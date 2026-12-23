@@ -26,6 +26,9 @@ for f in files:
     text=f.read_text();l=Links(f);l.feed(text);links+=l.local
     check('lang="it"' in text and 'lang="zh-Hans"' in text,f'Missing bilingual markup: {f}')
     check(not re.search(r'osservatorio|ricerca territoriale|ricerca volontaria|dei fabbisogni|社区研究',text,re.I),f'Legacy content: {f}')
+    if f.parent.name!='materiali':
+        for tag in ('og:title','og:description','og:image','og:url','twitter:card'):
+            check(f'property="{tag}"' in text or f'name="{tag}"' in text,f'Missing {tag}: {f}')
     if f.parent.name=='progetti':check('Contribuisci a realizzare questo progetto' in text,f'Missing CTA: {f}')
 for f in ('index.html','missione.html','chi-siamo.html','roadmap.html','cinesi-a-latina.html','comunita.html','progetti.html'):
     check((DIST/f).is_file(),f'Missing required page {f}')

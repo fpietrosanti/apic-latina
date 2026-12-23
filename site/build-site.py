@@ -7,14 +7,31 @@ def b(it,zh): return f'<span lang="it">{esc(it)}</span><span lang="zh-Hans">{esc
 def txt(tag,it,zh,cls=''): return f'<{tag} class="{cls}">{b(it,zh)}</{tag}>'
 def link(h,it,zh,cls=''): return f'<a class="{cls}" href="{h}">{b(it,zh)}</a>'
 def listing(it,zh):return '<ul>'+''.join('<li>'+b(i,z)+'</li>' for i,z in zip(it,zh))+'</ul>'
-def shell(title,body,sub=False,active=''):
+# Anteprime social (ticket #6). Cambiare BASE_URL quando ci sarà il dominio definitivo.
+BASE_URL='https://fpietrosanti.github.io/apic-latina/'
+META={}  # path -> (titolo zh, descrizione it, descrizione zh)
+def full_title(path,title,zt):
+ return 'APIC – Associazione Pontina Italo-Cinese | 拉蒂纳省中意交流协会' if path=='index.html' else f'{title} · APIC | {zt}'
+def meta(path,title):
+ zt,di,dz=META.get(path,('拉蒂纳省中意交流协会','Associazione Pontina Italo-Cinese: comunità, cultura, sport, famiglie ed economia fra Italia e Cina, a Latina e provincia.','拉蒂纳省中意交流协会：在拉蒂纳连接中意两国的社区、文化、体育、家庭与经贸交流。'))
+ url=BASE_URL+('' if path=='index.html' else path); ogt=esc(full_title(path,title,zt)); desc=esc(f'{di} {dz}'); img=BASE_URL+'img/anteprima-social.jpg'
+ return (f'<meta name="description" content="{desc}"><link rel="canonical" href="{url}">'
+  f'<meta property="og:type" content="website"><meta property="og:site_name" content="APIC · Associazione Pontina Italo-Cinese · 拉蒂纳省中意交流协会">'
+  f'<meta property="og:title" content="{ogt}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}">'
+  f'<meta property="og:locale" content="it_IT"><meta property="og:locale:alternate" content="zh_CN">'
+  f'<meta property="og:image" content="{img}"><meta property="og:image:secure_url" content="{img}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="APIC – Associazione Pontina Italo-Cinese · 拉蒂纳省中意交流协会">'
+  f'<meta property="og:image" content="{BASE_URL}img/anteprima-quadrata.jpg"><meta property="og:image:width" content="600"><meta property="og:image:height" content="600">'
+  f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{ogt}"><meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="{img}">'
+  f'<meta itemprop="name" content="{ogt}"><meta itemprop="description" content="{desc}"><meta itemprop="image" content="{BASE_URL}img/anteprima-quadrata.jpg">'
+  f'<meta name="theme-color" content="#204d40"><link rel="icon" href="{BASE_URL}img/favicon.svg" type="image/svg+xml"><link rel="icon" href="{BASE_URL}img/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="{BASE_URL}img/apple-touch-icon.png">')
+def shell(title,body,sub=False,active='',path='index.html'):
  root='../' if sub else ''
  nav=[('missione.html','Missione','使命'),('chi-siamo.html','Chi siamo','关于我们'),('progetti.html','Progetti','项目'),('roadmap.html','Roadmap','发展规划'),('cinesi-a-latina.html','Cinesi a Latina','拉蒂纳华人'),('comunita.html','Unisciti alla comunità','加入我们')]
- return f'''<!doctype html><html lang="it" data-lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="APIC, Associazione Pontina Italo-Cinese. Comunità, cultura, sport, famiglie ed economia."><title>{esc(title)} · APIC</title><link rel="stylesheet" href="{root}editorial.css"><script>try{{document.documentElement.dataset.lang=localStorage.getItem('apic-language')||'it';document.documentElement.lang=document.documentElement.dataset.lang==='zh'?'zh-Hans':'it'}}catch(e){{}}</script></head><body>
-<header><div class="wrap header-inner"><a class="brand" href="{root}index.html"><span class="mark"><i></i><i></i></span><span><strong>APIC</strong><small class="brand-it">Associazione Pontina Italo-Cinese</small><small class="brand-zh">拉蒂纳省中意交流协会</small></span></a><button type="button" class="menu" aria-label="Menu" aria-expanded="false">☰</button><nav>{''.join(link(root+h,i,z,'nav-join' if h=='comunita.html' else ('current' if active==h else '')) for h,i,z in nav)}</nav><div class="langs"><button data-language="it">IT</button><button data-language="zh">中文</button></div></div></header>
+ return f'''<!doctype html><html lang="it" data-lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{meta(path,title)}<title>{esc(full_title(path,title,META.get(path,('拉蒂纳省中意交流协会',))[0]))}</title><link rel="stylesheet" href="{root}editorial.css"><script>try{{document.documentElement.dataset.lang=localStorage.getItem('apic-language')||'it';document.documentElement.lang=document.documentElement.dataset.lang==='zh'?'zh-Hans':'it'}}catch(e){{}}</script></head><body>
+<div style="display:none" aria-hidden="true"><img src="{root}img/anteprima-quadrata.jpg" alt="" width="600" height="600"></div><header><div class="wrap header-inner"><a class="brand" href="{root}index.html"><span class="mark"><i></i><i></i></span><span><strong>APIC</strong><small class="brand-it">Associazione Pontina Italo-Cinese</small><small class="brand-zh">拉蒂纳省中意交流协会</small></span></a><button type="button" class="menu" aria-label="Menu" aria-expanded="false">☰</button><nav>{''.join(link(root+h,i,z,'nav-join' if h=='comunita.html' else ('current' if active==h else '')) for h,i,z in nav)}</nav><div class="langs"><button data-language="it">IT</button><button data-language="zh">中文</button></div></div></header>
 <main>{body}</main>
 <footer><div class="wrap foot"><div><strong>APIC</strong>{txt('p','Associazione Pontina Italo-Cinese','拉蒂纳省中意交流协会')}{txt('small','Iniziativa in fase costitutiva. Attività, date e collaborazioni in programma sono da confermare.','本协会正在筹备中，所列活动、日期及合作均有待确认。')}</div><div>{link(root+'missione.html','Missione','使命')}{link(root+'chi-siamo.html','Chi siamo','关于我们')}{link(root+'progetti.html','Progetti','项目')}{link(root+'roadmap.html','Roadmap','发展规划')}{link(root+'cinesi-a-latina.html','Cinesi a Latina','拉蒂纳华人')}{link(root+'comunita.html','Unisciti alla comunità','加入我们')}</div><div>{link(root+'comunita.html','Facebook · WhatsApp · WeChat','Facebook · WhatsApp · 微信')}{txt('small','Latina e provincia, Lazio, Italia','意大利拉齐奥大区拉蒂纳省')}</div></div></footer><script src="{root}editorial.js"></script></body></html>'''
-def write(path,title,body,sub=False,active=''): (D/path).write_text(shell(title,body,sub,active))
+def write(path,title,body,sub=False,active=''): (D/path).write_text(shell(title,body,sub,active,path))
 def pagehero(i,z,di,dz,eyei='',eyez=''):
  return '<section class="pagehero"><div class="wrap narrow">'+(txt('p',eyei,eyez,'eyebrow') if eyei else '')+txt('h1',i,z)+txt('p',di,dz,'intro')+'</div></section>'
 def join(root=''):return '<section class="join-band"><div class="wrap">'+txt('h2','Unisciti alla comunità','加入我们的社区')+txt('p','Incontriamoci nei gruppi Facebook, WhatsApp e WeChat, per condividere idee, eventi e nuove amicizie.','欢迎加入我们的Facebook群组、WhatsApp群和微信群，一起交流想法、分享活动、结识新朋友。')+link(root+'comunita.html','Entra nella comunità','加入社区','button light')+'</div></section>'
@@ -31,6 +48,15 @@ home+='<section class="wrap section"><div class="section-top">'+txt('h2','Vivere
 for a in [P[0],P[5],P[8],P[9]]:
  e=E[a['id']];home+='<article>'+txt('p',next(g[1] for g in groups if g[0]==a['area']),next(g[2] for g in groups if g[0]==a['area']),'eyebrow')+txt('h3',a['it']['title'],a['zh']['title'])+txt('p',a['it']['goal'],a['zh']['goal'])+link('progetti/'+a['id']+'.html','Scopri il progetto','了解详情','text-link')+'</article>'
 home+='</div></section><section class="section tinted"><div class="wrap editorial-split">'+txt('h2','Una comunità aperta, costruita dalle persone','由大家共同建设的开放社区')+'<div>'+txt('p','Italiani, cinesi, famiglie miste e nuove generazioni: l’appartenenza nasce dalla condivisione, non dal passaporto. Cultura, sport ed economia sono occasioni per rafforzare il territorio pontino.','意大利人、华人、中意家庭和年轻一代：归属感来自共同的经历，而不取决于护照。文化、体育和经贸，都是推动拉蒂纳地区发展的契机。')+link('chi-siamo.html','Conosci APIC','认识APIC','text-link')+' · '+link('roadmap.html','La nostra roadmap','发展规划','text-link')+'</div></div></section><div id="participate">'+join()+'</div>'
+META.update({
+ 'missione.html':('我们的使命','Connettere le persone, valorizzare le culture, creare opportunità per il territorio pontino.','连接人与人，弘扬两国文化，为拉蒂纳地区创造发展机遇。'),
+ 'chi-siamo.html':('关于我们','Chi siamo: un’iniziativa nata a Latina, promossa da Wenqiu Ke e Fabio Pietrosanti. Cerchiamo co-fondatori.','关于我们：在拉蒂纳发起的协会倡议，由Wenqiu Ke和Fabio Pietrosanti共同发起，诚邀联合创始人。'),
+ 'progetti.html':('我们的项目','15 progetti: cultura, sport, famiglie, economia, innovazione e collaborazione fra Italia e Cina.','15个项目：文化、体育、家庭、经贸、科技创新与中意合作。'),
+ 'roadmap.html':('发展规划','Roadmap 2027–2029: prima le relazioni e la partecipazione, poi attività ricorrenti e progetti più grandi.','2027–2029年发展规划：先建立联系、吸引参与，再开展固定活动和更大规模的项目。'),
+ 'cinesi-a-latina.html':('拉蒂纳华人','Residenti con cittadinanza cinese a Latina e provincia, 2020–2025: dati, grafici e fonti.','2020–2025年拉蒂纳市及拉蒂纳省中国籍居民：数据、图表与来源。'),
+ 'comunita.html':('加入我们的社区','Unisciti ai gruppi Facebook, WhatsApp e WeChat di APIC.','欢迎加入APIC的Facebook群组、WhatsApp群和微信群。'),
+ 'manifesto.html':('我们的使命','Connettere le persone, valorizzare le culture, creare opportunità per il territorio pontino.','连接人与人，弘扬两国文化，为拉蒂纳地区创造发展机遇。'),
+})
 write('index.html','Ponte Pontino Italia–Cina',home)
 mission=pagehero('La nostra missione','我们的使命','Connettere le persone. Valorizzare le culture. Creare opportunità per il territorio pontino.','连接人与人，弘扬两国文化，为拉蒂纳地区创造发展机遇。')
 for i,z,d,dz in [
@@ -66,6 +92,7 @@ for a in P:
  if a['id']=='capodanno':
   body+='<section class="section tinted"><div class="wrap poster-layout"><div>'+txt('h2','La locandina della Festa della Primavera','春节文化节海报')+txt('p','Una possibile identità visiva della prima edizione, da sottoporre al Comune e ai partner. Il 6 febbraio 2027 è la data del Capodanno lunare, non una conferma della manifestazione.','这是首届活动视觉形象的初步设计，将提交市政府和合作方审议。2027年2月6日是农历春节，并非已确定的活动日期。')+'</div><figure class="poster"><div class="poster-top"><span>APIC</span><span>拉蒂纳省中意交流协会</span></div><div class="poster-main"><p>春 节</p><h2>CAPODANNO<br>CINESE<br>A LATINA</h2><p class="poster-sub">Festa della Primavera · 春节文化节</p><div class="poster-date">6 FEBBRAIO 2027 <small>RICORRENZA LUNARE</small></div></div><img src="../hero.png" alt="Illustrazione della festa"><div class="poster-bottom">PIAZZA DEL POPOLO · LATINA<br><small>Proposta grafica · evento, data e luogo da confermare<br>活动海报草案 · 时间地点待确认</small></div></figure></div></section>'
  body+='<section class="contribute"><div class="wrap narrow">'+txt('h2','Contribuisci a realizzare questo progetto','参与实现这个项目')+txt('p','Il progetto è pensato per essere aperto a chi vuole aiutare nella sua realizzazione, dalla singola attività al coordinamento.','本项目欢迎所有愿意出力的人加入，无论是参与一次活动，还是承担协调工作。')+txt('h3','Coordinamento','协调负责人')+txt('p',i['lead'],z['lead'])+txt('h3','Competenze e contributi','所需技能与贡献')+listing(i['team'],z['team'])+txt('h3','Impegno indicativo','预计投入时间')+txt('p',i['time'],z['time'])+link('../comunita.html','Unisciti alla comunità e proponiti','加入社区，报名参与','button')+'</div></section>'
+ META['progetti/'+a['id']+'.html']=(z['title'],i['goal'],z['goal'])
  write('progetti/'+a['id']+'.html',i['title'],body,True,'progetti.html')
 # Ticket #5: QR WeChat personale di Wenqiu Ke, che gestisce il gruppo WeChat dell'associazione.
 QR_WECHAT='<figure class="qr"><img src="img/qr-wechat-wenqiu-ke.jpg" alt="QR code WeChat di Wenqiu Ke" width="240">'+txt('figcaption','Scansiona il QR con WeChat e aggiungi Wenqiu Ke: ti inserirà nel gruppo dell’associazione.','用微信扫描二维码，添加Wenqiu Ke为好友，她会邀请你加入协会微信群。')+'</figure>'
