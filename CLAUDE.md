@@ -2,7 +2,7 @@
 
 ## Obiettivo
 
-Proseguire APIC, Associazione Pontina Italo-Cinese, come progetto civico e culturale aperto, radicato a Latina e provincia. Promuovere l'incontro fra residenti cinesi, italiani di cultura cinese, famiglie miste, cittadini italiani e chiunque condivida la missione. Il sito e la documentazione sono prototipi, da trasformare in strumenti operativi. Wenqiu è la possibile promotrice iniziale; non attribuirle un ruolo statutario senza conferma.
+Proseguire APIC, Associazione Pontina Italo-Cinese, come progetto civico e culturale aperto, radicato a Latina e provincia. Promuovere l'incontro fra residenti cinesi, italiani di cultura cinese, famiglie miste, cittadini italiani e chiunque condivida la missione. Il sito e la documentazione sono prototipi, da trasformare in strumenti operativi. L'iniziativa è promossa da Wenqiu Ke e Fabio Pietrosanti (decisione 23/12/2026, pagina Chi siamo); si cercano co-fondatori. Non attribuire ruoli statutari senza conferma.
 
 Leggere prima README.md, conoscenza/BRIEF_E_DECISIONI.md, conoscenza/STATO_E_GOVERNANCE.md e operazioni/BACKLOG.md. I documenti correnti sono quelli di documenti/docx (gli stessi contenuti sono disponibili in Markdown per il contesto). Le scelte più recenti prevalgono su quelle precedenti. Questo file è un handover, non un'autorizzazione ad agire verso terzi.
 

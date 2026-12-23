@@ -48,6 +48,7 @@ Creare una associazione pontina italo-cinese, locale e aperta, che raggruppi la 
 
 - **Canali social:** la comunità usa tre gruppi: **Gruppo Facebook, Gruppo WhatsApp e Gruppo WeChat**. Instagram e Xiaohongshu (小红书) non sono più previsti. Sito e documenti aggiornati di conseguenza (ticket #3).
 - **Repository pubblico:** il progetto è sviluppato in un repository GitHub pubblico con sito su GitHub Pages (ticket #1), non più in un Git privato. Resta il divieto di pubblicare dati personali, contatti privati e credenziali.
+- **Promotori:** l'iniziativa parte da Wenqiu Ke e Fabio Pietrosanti, conosciutisi grazie a un progetto cross-border di logistica internazionale (reindustrializzazione logistica ex Pacifico, con GLS, collegamento aeroportuale di Fiumicino tra Cina e Latina). Il sito dichiara che siamo all'inizio e cerchiamo co-fondatori. Foto e profili LinkedIn da inserire (ticket #4).
 - **Cinese:** revisione linguistica completa per un lettore madrelingua istruito; glossario in operazioni/revisione_zh/GLOSSARIO.md (ticket #2).
 
 ## Crescita e sostenibilità
