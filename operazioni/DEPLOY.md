@@ -33,7 +33,7 @@ Aprire http://127.0.0.1:8080. Questo è un esempio per staging locale, non una p
 5. Automatizzare le sole verifiche non distruttive; nessun segreto in codice.
 
 ## Migrazione dei dati e dei canali
-Non esistono adesioni gestite dal sistema, dati personali o database da trasferire. I link WhatsApp e WeChat devono essere veri inviti amministrati dal gruppo promotore. Lo stesso vale per account social e QR. Dopo la conferma, aggiornare sorgente e pagina, verificare pubblico IT/ZH e policy. Non trasformare il portale in un sistema di raccolta dati senza una finalità definita, approvazione, minimizzazione, sicurezza e informativa.
+Non esistono adesioni gestite dal sistema, dati personali o database da trasferire. I link dei gruppi Facebook, WhatsApp e WeChat devono essere veri inviti amministrati dal gruppo promotore. Lo stesso vale per account social e QR. Dopo la conferma, aggiornare sorgente e pagina, verificare pubblico IT/ZH e policy. Non trasformare il portale in un sistema di raccolta dati senza una finalità definita, approvazione, minimizzazione, sicurezza e informativa.
 
 ## Nota sulla versione ChatGPT
 Il codice è stato ottenuto dal commit pubblico attualmente pubblicato nel prototipo (versione 7). La nuova istanza potrà servirlo integralmente in modo indipendente. Non sono incluse credenziali di pubblicazione, né esiste in questo ZIP un collegamento attivo per modificare l'istanza ChatGPT: mantenerla o ritirarla è una decisione del proprietario.

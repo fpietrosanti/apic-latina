@@ -7,7 +7,7 @@
 | Nome e brand bilingue | Denominazione definitiva, forma giuridica, sede, almeno i fondatori necessari e ruolo di Wenqiu |
 | 15 progetti con ipotesi | Referenti, membri dei team, spazi, partner, preventivi, date |
 | Bozza di statuto e atto costitutivo | Revisione professionale; approvazione, sottoscrizione e registrazione da parte dei fondatori; eventuale RUNTS |
-| Sito pubblico statico | Hosting autonomo, proprietà dominio, backup; account WhatsApp, WeChat, Facebook, Instagram, Xiaohongshu |
+| Sito pubblico statico | Hosting autonomo, proprietà dominio, backup; gruppi Facebook, WhatsApp e WeChat |
 | Locandina Capodanno concept | Fattibilità, permessi, patrocinio, sicurezza, copertura e programma |
 | Mappa romana e istituzioni per matching | Contatto autorizzato; partner disponibili; eventuali accordi o patrocini |
 | Crescita 2027–2029, budget e soglie | Approvazione delle quote e costi reali, iscritti effettivi e rendicontazione |

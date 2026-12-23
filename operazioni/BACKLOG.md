@@ -7,7 +7,7 @@ I tempi sono sequenziali e indicativi rispetto alla disponibilità delle persone
 | P0 | Repository privato e ambiente di staging | Accesso server e decisione hosting | Validazione, build riproducibile, staging protetto, rollback documentato |
 | P0 | Conferma promotori, missione, forma giuridica | Wenqiu e altri fondatori; revisione professionale | Bozza approvata dagli interessati; ruoli e forma confermati; iter definito |
 | P0 | Logo, denominazione e identità | Decisione fondatori | Marchio doppia arcata, nome IT/ZH validati e usabili su sito e comunicazione |
-| P0 | Creazione gruppi WhatsApp/WeChat | Amministratori reali e approvazione | Inviti validi, QR forniti dove opportuno, moderazione e regole condivise |
+| P0 | Creazione gruppi Facebook/WhatsApp/WeChat | Amministratori reali e approvazione | Inviti validi, QR forniti dove opportuno, moderazione e regole condivise |
 | P0 | Capodanno 2027: fattibilità | Disponibilità promotori e Comune, autorizzazioni e budget | Proposta con programma, concept, spazi, sicurezza e preventivo; decisione go/no-go per format |
 | P1 | Calendario pubblico e gestione attività | Referenti e comunicazione | Eventi con stato esplicito, orari/luoghi verificati e approvazione prima della pubblicazione |
 | P1 | Reclutamento leadership e contributor | Referenti e comunità | Per ogni progetto un referente, compiti e impegno; percorso semplice di candidatura, senza profilazione |

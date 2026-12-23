@@ -291,7 +291,7 @@ Contribuisci. Referente partenariati e rete; Contatti con associazioni romane, C
 
 ### Comunicazione bilingue e portale aperto
 
-Un portale bilingue racconta missione, iniziative e modalità di partecipazione. WhatsApp e WeChat sono i luoghi di incontro della comunità; Instagram, Facebook e Xiaohongshu fanno conoscere ciò che accade, nel rispetto delle persone e delle regole delle piattaforme.
+Un portale bilingue racconta missione, iniziative e modalità di partecipazione. I gruppi Facebook, WhatsApp e WeChat sono i luoghi di incontro della comunità e i canali con cui si annunciano le attività, nel rispetto delle persone e delle regole delle piattaforme.
 
 Format e soglia. Due gruppi con moderazione bilingue; calendario pubblico, aggiornamenti periodici e regole condivise. Link d'invito e account da attivare dal gruppo promotore.
 
@@ -301,7 +301,7 @@ Realizzazione. Concordare linee editoriali, accessi, privacy e modalità di revi
 
 Risultato. Sito bilingue, calendario editoriale, linee guida e archivio di contenuti autorizzati.
 
-Contribuisci. Responsabile comunicazione e contenuti digitali; Redazione e traduzioni IT/ZH, Web e gestione documentazione, Facebook, Instagram, WeChat, Xiaohongshu, Foto e grafica autorizzate. Impegno: 1–2 ore/settimana.
+Contribuisci. Responsabile comunicazione e contenuti digitali; Redazione e traduzioni IT/ZH, Web e gestione documentazione, Gruppi Facebook, WhatsApp e WeChat, Foto e grafica autorizzate. Impegno: 1–2 ore/settimana.
 
 ## 12. Governance aperta e sostenibilità
 
@@ -390,7 +390,7 @@ I progetti avanzano sulla base di interesse documentato, referente e almeno un c
 
 ### Comunicazione e invito alla comunità
 
-Il sito bilingue presenta homepage essenziale, Missione, Chi siamo, Progetti (15 pagine dedicate), Roadmap, Cinesi a Latina e Unisciti alla comunità. Le CTA ufficiali di WhatsApp e WeChat devono condurre a inviti reali, pubblicati dopo approvazione; Facebook, Instagram e 小红书 saranno canali divulgativi. Ogni pagina di progetto descrive il piano prima della sezione finale per contribuire.
+Il sito bilingue presenta homepage essenziale, Missione, Chi siamo, Progetti (15 pagine dedicate), Roadmap, Cinesi a Latina e Unisciti alla comunità. Le CTA ufficiali dei gruppi Facebook, WhatsApp e WeChat devono condurre a inviti reali, pubblicati dopo approvazione. Ogni pagina di progetto descrive il piano prima della sezione finale per contribuire.
 
 ## 16. Obiettivi di crescita e metriche
 
@@ -457,7 +457,7 @@ Le cifre 2028–2029 sono scenari aggiuntivi, non preventivi. Nessun affitto sta
 
 - Preparare proposta al Comune per il Capodanno, con locandina concept, programma, budget e verifica realizzabilità.
 
-- Attivare WhatsApp e WeChat con inviti ufficiali e regole di moderazione; account Facebook, Instagram e Xiaohongshu.
+- Attivare i gruppi Facebook, WhatsApp e WeChat con inviti ufficiali e regole di moderazione.
 
 - Avviare primi colloqui con Camera/INFORMARE, associazioni romane, scuola/CPIA e centro sportivo.
 

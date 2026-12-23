@@ -16,7 +16,7 @@ Leggere prima README.md, conoscenza/BRIEF_E_DECISIONI.md, conoscenza/STATO_E_GOV
 - Badminton, Mahjong ricreativo senza puntate, Xiangqi e Weiqi: partire da piccoli gruppi e ampliare alla cittadinanza. Bambini e scuole richiedono accordi, tutela dei minori e consenso per immagini. Italiano con storia ed educazione civica, cinese per italiani, storia cinese, cucina e scambi familiari.
 - Business Club e Latina–China Business Forum: incontri B2B prequalificati, coinvolgimento di istituzioni italiane e cinesi, convegno e matching. Nessun impegno di terzi o risultato commerciale garantito. Valorizzare le attività romane, evitare duplicazione.
 - AI Beyond Borders: divulgazione seguita da workshop per specialisti, modelli aperti e presentazione del progetto indipendente EU-China Commons. Non confondere ricerca tecnica di terzi con l'area di ricerca comunitaria rimossa.
-- CTA "Unisciti alla comunità": WhatsApp + WeChat; Facebook, Instagram e Xiaohongshu per comunicazione pubblica. Nessun invito fittizio o account inventato. Inserire inviti e QR soltanto forniti/approvati dal proprietario; rispettare termini dei servizi e privacy.
+- CTA "Unisciti alla comunità": Gruppo Facebook, Gruppo WhatsApp e Gruppo WeChat (decisione 23/12/2026; Instagram e Xiaohongshu non previsti). Nessun invito fittizio o account inventato. Inserire inviti e QR soltanto forniti/approvati dal proprietario; rispettare termini dei servizi e privacy.
 - Obiettivi e cifre 2027–2029 sono scenari da validare, non soci reali o finanziamenti. Budget originario mantenuto; 500 euro quale tetto indicativo per comunicazione.
 
 ## Gerarchia delle fonti

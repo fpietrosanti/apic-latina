@@ -48,7 +48,7 @@ Questo archivio contiene la base di conoscenza e i sorgenti correnti del progett
 - Il sito è pubblico sul prototipo: https://apic-pontino-italia-cina.brainyshark8192.chatgpt.site/
 - Versione pubblicata 7, commit sorgente d10f41deeb79beb61aac011444195749793d0d25. Snapshot allineato alla versione più recente verificata il 23/12/2026.
 - Il progetto associativo è in fase costitutiva: nessun organo, patrocinio, partnership, evento o quota è presentato come già approvato. Le date e gli obiettivi rimangono ipotesi.
-- Non sono stati forniti link ufficiali WhatsApp/WeChat né account social verificati.
+- Canali previsti: Gruppo Facebook, Gruppo WhatsApp, Gruppo WeChat. Non sono ancora stati forniti link d'invito o QR ufficiali.
 - La ricerca territoriale e l'Osservatorio demografico e dei fabbisogni sono stati rimossi per decisione del promotore. **Cinesi a Latina** rimane solo informativa con dati 2020–2025.
 - La presentazione è archiviata come PDF visivo (render delle slide), PNG e sorgente strutturato, non come esportazione PowerPoint nativa. La presentazione originale rimane in https://chatgpt.com/space/page_6f971a01a8f48191980c304641a7666b.
 

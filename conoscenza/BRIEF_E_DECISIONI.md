@@ -28,7 +28,7 @@ Creare una associazione pontina italo-cinese, locale e aperta, che raggruppi la 
 
 ### Comunità e rete romano-pontina
 - Valorizzare l'associazionismo romano, senza imporre sovraccarico o duplicare. Partecipare alle iniziative di Roma già esistenti, invitare a Latina docenti, artisti, appassionati, operatori e delegazioni, co-organizzare poche iniziative concrete. I documenti contengono mappa e fonti per gli interlocutori.
-- Comunicazione bilingue: WhatsApp e WeChat come ingresso alla comunità; Instagram, Facebook e Little Red Book (Xiaohongshu) come canali pubblici. Non sono ancora configurati.
+- Comunicazione bilingue: Gruppo Facebook, Gruppo WhatsApp e Gruppo WeChat (decisione del 23 dicembre 2026, vedi sotto). Non sono ancora configurati.
 - Visione open commons: ogni progetto ha obiettivi, ipotesi di realizzazione, destinatari, soglie, attività di gestione e contributori. Ricerca di membri dei team e di leader disposti ad assumersi responsabilità operative. Documentazione riutilizzabile quando lecita; non dati e credenziali private.
 
 ## Decisioni editoriali del sito
@@ -43,6 +43,12 @@ Creare una associazione pontina italo-cinese, locale e aperta, che raggruppi la 
 ## Decisione più recente (22 dicembre 2026)
 
 **Eliminare ricerca e Osservatorio demografico e dei fabbisogni dappertutto.** Rimossa l'area di ricerca comunitaria, il progetto Osservatorio, il questionario di indagine, le metriche e i richiami nella roadmap, nello statuto, nei documenti, nelle slide e nel sito. Le statistiche aggregate su Cinesi a Latina restano una pagina informativa, non un progetto di ricerca. Il prototipo consta ora di 15 progetti e 15 slide. La voce budget originaria "ricerca e comunicazione" di €500 è stata mantenuta come tetto indicativo per la sola comunicazione, senza modificare il totale: scelta di lavoro esplicitata ai promotori.
+
+## Decisioni del 23 dicembre 2026 (prosecuzione con Claude Code)
+
+- **Canali social:** la comunità usa tre gruppi: **Gruppo Facebook, Gruppo WhatsApp e Gruppo WeChat**. Instagram e Xiaohongshu (小红书) non sono più previsti. Sito e documenti aggiornati di conseguenza (ticket #3).
+- **Repository pubblico:** il progetto è sviluppato in un repository GitHub pubblico con sito su GitHub Pages (ticket #1), non più in un Git privato. Resta il divieto di pubblicare dati personali, contatti privati e credenziali.
+- **Cinese:** revisione linguistica completa per un lettore madrelingua istruito; glossario in operazioni/revisione_zh/GLOSSARIO.md (ticket #2).
 
 ## Crescita e sostenibilità
 - 2027: 60 soci, 7–10 volontari, 3–4 gruppi ricorrenti.
