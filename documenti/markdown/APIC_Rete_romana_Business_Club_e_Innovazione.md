@@ -180,7 +180,7 @@ La Camera cinese in Italia pubblica info@cccit.org e WeChat CCCIT2021. Invitare 
 
 ## 8. Europa–Cina: intelligenza artificiale e digital commons
 
-Titolo proposto: AI Beyond Borders — Intelligenze artificiali europee e cinesi / 欧洲与中国人工智能及数字公共资源交流日. Evento tecnico-culturale, distinto dal forum commerciale: far conoscere gli ecosistemi, sperimentare, discutere opportunità di collaborazione e presentare EU-China Commons. Possibile sede a Latina con Sapienza, o a Roma in coproduzione; non annunciare partner senza conferma.
+Titolo proposto: AI Beyond Borders — Intelligenze artificiali europee e cinesi / 中欧人工智能与数字公共资源交流日. Evento tecnico-culturale, distinto dal forum commerciale: far conoscere gli ecosistemi, sperimentare, discutere opportunità di collaborazione e presentare EU-China Commons. Possibile sede a Latina con Sapienza, o a Roma in coproduzione; non annunciare partner senza conferma.
 
 | Sessione | Programma proposto |
 | --- | --- |
