@@ -1,0 +1,840 @@
+[
+  {
+    "i": 0,
+    "shapes": [
+      {
+        "name": "Brand",
+        "text": "APIC"
+      },
+      {
+        "name": "Title",
+        "text": "Associazione Pontina\nItalo-Cinese"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Due culture. Una comunità."
+      },
+      {
+        "name": "Body",
+        "text": "Progetto associativo 2027–2029\nDicembre 2026"
+      },
+      {
+        "name": "Caption",
+        "text": "Illustrazione concettuale"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 1,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "La nostra missione"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Una comunità aperta a chiunque desideri avvicinare Italia e Cina, a partire dalla vita quotidiana."
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Aggregazione"
+      },
+      {
+        "name": "Body",
+        "text": "Cittadini cinesi, italiani di cultura cinese, famiglie miste e nuove generazioni trovano un punto di incontro."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Scambio reciproco"
+      },
+      {
+        "name": "Body",
+        "text": "Lingua, storia, cucina, sport e attività nelle scuole fanno conoscere entrambe le culture."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Sviluppo territoriale"
+      },
+      {
+        "name": "Body",
+        "text": "Relazioni fra persone, imprese e istituzioni creano occasioni di cooperazione e internazionalizzazione."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 2,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Cinesi a Latina: un quadro demografico"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Residenti di cittadinanza cinese, 1° gennaio di ogni anno  |  Ultimo anno verificato: 2025"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Comune di Latina  −17,0%"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Provincia di Latina  +2,4%"
+      },
+      {
+        "name": "Year",
+        "text": "2020"
+      },
+      {
+        "name": "Value",
+        "text": "382"
+      },
+      {
+        "name": "Year",
+        "text": "2020"
+      },
+      {
+        "name": "Value",
+        "text": "831"
+      },
+      {
+        "name": "Year",
+        "text": "2021"
+      },
+      {
+        "name": "Value",
+        "text": "393"
+      },
+      {
+        "name": "Year",
+        "text": "2021"
+      },
+      {
+        "name": "Value",
+        "text": "892"
+      },
+      {
+        "name": "Year",
+        "text": "2022"
+      },
+      {
+        "name": "Value",
+        "text": "362"
+      },
+      {
+        "name": "Year",
+        "text": "2022"
+      },
+      {
+        "name": "Value",
+        "text": "838"
+      },
+      {
+        "name": "Year",
+        "text": "2023"
+      },
+      {
+        "name": "Value",
+        "text": "341"
+      },
+      {
+        "name": "Year",
+        "text": "2023"
+      },
+      {
+        "name": "Value",
+        "text": "830"
+      },
+      {
+        "name": "Year",
+        "text": "2024"
+      },
+      {
+        "name": "Value",
+        "text": "328"
+      },
+      {
+        "name": "Year",
+        "text": "2024"
+      },
+      {
+        "name": "Value",
+        "text": "832"
+      },
+      {
+        "name": "Year",
+        "text": "2025"
+      },
+      {
+        "name": "Value",
+        "text": "317"
+      },
+      {
+        "name": "Year",
+        "text": "2025"
+      },
+      {
+        "name": "Value",
+        "text": "851"
+      },
+      {
+        "name": "Source",
+        "text": "Fonte: Tuttitalia, elaborazioni dei dati ISTAT 2020–2025. Scala comune 0–1.000. La cittadinanza non misura l’intera comunità culturale cinese."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 3,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Le aree di attività"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Progetti definiti nella loro idea e aperti a persone che vogliono realizzarli."
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Cultura e formazione"
+      },
+      {
+        "name": "Body",
+        "text": "Capodanno, italiano e civica, cinese, storia della Cina e cucina."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Sport e giochi della mente"
+      },
+      {
+        "name": "Body",
+        "text": "Badminton, Mahjong ricreativo, Xiangqi e Weiqi."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Famiglie e bambini"
+      },
+      {
+        "name": "Body",
+        "text": "Laboratori bilingui e attività con scuole e genitori."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Sviluppo economico"
+      },
+      {
+        "name": "Body",
+        "text": "Business Club Italia–Cina e Forum con matching B2B."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Tecnologia e innovazione"
+      },
+      {
+        "name": "Body",
+        "text": "Intelligenza artificiale ed EU-China Commons."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Comunità e collaborazione"
+      },
+      {
+        "name": "Body",
+        "text": "Rete Roma–Latina, comunicazione bilingue e governance aperta."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 4,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Capodanno cinese a Latina"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Una festa annuale della comunità pontina, aperta alla cittadinanza"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Date",
+        "text": "6"
+      },
+      {
+        "name": "Date",
+        "text": "FEBBRAIO 2027"
+      },
+      {
+        "name": "Caption",
+        "text": "Ricorrenza lunare\nEvento da confermare"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Piazza del Popolo"
+      },
+      {
+        "name": "Body",
+        "text": "Proposta di manifestazione civica e culturale con musica, calligrafia, giochi e racconti delle tradizioni."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Un format per famiglie"
+      },
+      {
+        "name": "Body",
+        "text": "Laboratori e assaggi con operatori idonei. Il progetto prevede un programma bilingue."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Avvio sostenibile"
+      },
+      {
+        "name": "Body",
+        "text": "Autorizzazioni, risorse, partner e sicurezza da confermare. Possibile prima edizione ridotta (€1.000–3.000)."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 5,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Lingue, cultura e famiglie"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Programmi complementari, da avviare con piccoli gruppi e professionisti o volontari competenti"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Per italiani"
+      },
+      {
+        "name": "Body",
+        "text": "Mandarino per principianti, storia e cultura della Cina, laboratori di cucina regionale e ricettario bilingue."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Per cinesi"
+      },
+      {
+        "name": "Body",
+        "text": "Italiano pratico, storia italiana ed educazione civica. Orientamento ai corsi qualificati del CPIA."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Per entrambi"
+      },
+      {
+        "name": "Body",
+        "text": "La Cina entra a scuola: racconti, arte, giochi, testimonianze volontarie e incontri tra famiglie."
+      },
+      {
+        "name": "Bottom",
+        "text": "Soglie pilota: 8 interessati per ogni percorso linguistico, 10–12 per laboratorio, 5 famiglie e una scuola disponibile."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 6,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Sport e giochi della mente"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Il nucleo cinese può dare avvio alle attività, aperte alla cittadinanza e ai principianti"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Badminton"
+      },
+      {
+        "name": "Body",
+        "text": "Quattro prove con almeno 10 interessati in palestra. Poi incontri settimanali e possibile open day autorizzato al mercato del martedì."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Mahjong"
+      },
+      {
+        "name": "Body",
+        "text": "Serata dimostrativa con 8 persone e due tavoli. Incontri ricreativi, senza puntate né premi in denaro."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Xiangqi e Weiqi"
+      },
+      {
+        "name": "Body",
+        "text": "Scacchi cinesi con 6 interessati e 3 scacchiere. Possibili tornei amichevoli, attività con scuole e Go con tutor."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 7,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Business Club Italia–Cina"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Connettere aziende, aspiranti imprenditori e professionisti del territorio pontino"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Conoscersi"
+      },
+      {
+        "name": "Body",
+        "text": "Primo tavolo con almeno 6 operatori, poi appuntamenti trimestrali. Schede bilingui su prodotti, competenze e bisogni."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Fare emergere filiere"
+      },
+      {
+        "name": "Body",
+        "text": "Agroalimentare, logistica e servizi come prime ipotesi. Verifica delle richieste reali e dei partner pertinenti."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Sviluppare relazioni"
+      },
+      {
+        "name": "Body",
+        "text": "Mentoring, visite aziendali, contatti e orientamento verso Camera di Commercio e ICE."
+      },
+      {
+        "name": "Bottom",
+        "text": "APIC facilita il dialogo: non garantisce affari né sostituisce consulenti o intermediari qualificati."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 8,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Latina–China Business Forum"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Convegno istituzionale + matching B2B prequalificato, in presenza e da remoto"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Mattina"
+      },
+      {
+        "name": "Body",
+        "text": "Mercato cinese, strumenti export, due filiere selezionate e pitch aziendali."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Pomeriggio"
+      },
+      {
+        "name": "Body",
+        "text": "Incontri di 20 minuti concordati fra aziende; mentoring per aspiranti imprenditori."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Dopo l’evento"
+      },
+      {
+        "name": "Body",
+        "text": "Follow-up a 7, 30 e 90 giorni; rapporto aggregato sulle azioni successive."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Obiettivi pilota"
+      },
+      {
+        "name": "Metric",
+        "text": "20–30 operatori\n20–30 matching concordati\n8 azioni di approfondimento\n3 seguiti documentati a 90 giorni"
+      },
+      {
+        "name": "Caption",
+        "text": "Almeno 12 incontri accettati prima di confermare l’evento autonomo."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 9,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "AI Beyond Borders"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Una giornata di confronto tra intelligenza artificiale europea e cinese"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Sessione divulgativa"
+      },
+      {
+        "name": "Body",
+        "text": "60–90 minuti per capire modelli, applicazioni quotidiane, possibilità di utilizzo e limiti. Accessibile a tutti."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Workshop specialistico"
+      },
+      {
+        "name": "Body",
+        "text": "2–3 ore dedicate a modelli aperti, inferenza locale, interoperabilità, riproducibilità e digital commons."
+      },
+      {
+        "name": "Callout",
+        "text": "EU-China Commons: presentazione del progetto e confronto con ricercatori e sviluppatori, se confermati."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 10,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Una rete pontina collegata a Roma"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Collaborazioni da costruire, senza duplicare le attività delle associazioni esistenti"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Roma → Latina"
+      },
+      {
+        "name": "Body",
+        "text": "Invitare docenti, artisti, giocatori e delegazioni, con APIC a curare la comunità locale."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Latina → Roma"
+      },
+      {
+        "name": "Body",
+        "text": "Partecipare a iniziative culturali ed economiche già organizzate, portando famiglie, imprese e competenze pontine."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Insieme"
+      },
+      {
+        "name": "Body",
+        "text": "Concordare poche iniziative reciproche e un calendario condiviso."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Interlocutori potenziali"
+      },
+      {
+        "name": "Body",
+        "text": "Federazione Internazionale Cinesi di Roma, Associna, ASIC, Sinaforum, Istituto Confucio.\n\nComune, scuole, CPIA, Camera di Commercio e INFORMARE.\n\nICE, Ambasciata RPC, CCPIT/CCOIC, camere e comunità tecnologiche."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 11,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Un progetto aperto, da costruire insieme"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Metodo ispirato all’open source e ai commons, con responsabilità chiare"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Number",
+        "text": "01"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Idea e piano"
+      },
+      {
+        "name": "Body",
+        "text": "Obiettivi, destinatari, ipotesi e soglia di partenza."
+      },
+      {
+        "name": "Number",
+        "text": "02"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Team"
+      },
+      {
+        "name": "Body",
+        "text": "Referente e contributori, competenze e tempo disponibile."
+      },
+      {
+        "name": "Number",
+        "text": "03"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Realizzazione"
+      },
+      {
+        "name": "Body",
+        "text": "Mandato, spazi, risorse, verifiche e prima attività."
+      },
+      {
+        "name": "Number",
+        "text": "04"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Risultati aperti"
+      },
+      {
+        "name": "Body",
+        "text": "Feedback, resoconto e materiali condivisibili."
+      },
+      {
+        "name": "Caption",
+        "text": "Il sito presenta il progetto prima della sezione finale “Contribuisci a realizzare questo progetto”."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 12,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Roadmap 2027–2029"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Sviluppo progressivo, subordinato a domanda, referenti e risorse"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Year",
+        "text": "2027"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Avvio"
+      },
+      {
+        "name": "Metrics",
+        "text": "60 soci\n7–10 volontari\n3–4 gruppi ricorrenti"
+      },
+      {
+        "name": "Body",
+        "text": "Costituzione, comunità e attività pilota."
+      },
+      {
+        "name": "Year",
+        "text": "2028"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Consolidamento"
+      },
+      {
+        "name": "Metrics",
+        "text": "100 soci\n12 volontari\n5–6 gruppi ricorrenti"
+      },
+      {
+        "name": "Body",
+        "text": "Attività ricorrenti, Roma e progetti con partner."
+      },
+      {
+        "name": "Year",
+        "text": "2029"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Sviluppo"
+      },
+      {
+        "name": "Metrics",
+        "text": "150 soci\n20 volontari\n7–8 gruppi ricorrenti"
+      },
+      {
+        "name": "Body",
+        "text": "Estensione ai comuni, scuole e rete d’impresa."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 13,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Crescita: sostenibilità economica"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Scenario ordinario 2027 del dossier iniziale; 2028–2029 sono proiezioni di lavoro"
+      },
+      {
+        "name": "Footer",
+        "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Entrate e spese ordinarie (€)"
+      },
+      {
+        "name": "Year",
+        "text": "2027"
+      },
+      {
+        "name": "Value",
+        "text": "6880"
+      },
+      {
+        "name": "Value",
+        "text": "5450"
+      },
+      {
+        "name": "Year",
+        "text": "2028"
+      },
+      {
+        "name": "Value",
+        "text": "11.000"
+      },
+      {
+        "name": "Value",
+        "text": "9200"
+      },
+      {
+        "name": "Year",
+        "text": "2029"
+      },
+      {
+        "name": "Value",
+        "text": "16.000"
+      },
+      {
+        "name": "Value",
+        "text": "13.500"
+      },
+      {
+        "name": "Legend",
+        "text": "Entrate"
+      },
+      {
+        "name": "Legend",
+        "text": "Spese"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Saldo teorico 2027"
+      },
+      {
+        "name": "Value",
+        "text": "€1.430"
+      },
+      {
+        "name": "Body",
+        "text": "Senza sponsor: −€70.\nIl festival, il Forum e l’IA richiedono budget separati e copertura confermata."
+      },
+      {
+        "name": "Source",
+        "text": "Quote da deliberare; entrate e costi non impegnati. Scenari, non previsioni garantite."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "i": 14,
+    "shapes": [
+      {
+        "name": "Title",
+        "text": "Unisciti alla comunità"
+      },
+      {
+        "name": "Body",
+        "text": "Insieme possiamo far crescere i progetti APIC, partecipare alle iniziative o dare un contributo diretto alla loro realizzazione."
+      },
+      {
+        "name": "Channel",
+        "text": "WhatsApp"
+      },
+      {
+        "name": "Channel",
+        "text": "WeChat"
+      },
+      {
+        "name": "Caption",
+        "text": "Link di invito ufficiali in preparazione"
+      },
+      {
+        "name": "Website",
+        "text": "apic-pontino-italia-cina.brainyshark8192.chatgpt.site"
+      }
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,9 @@
+# Provenienza e stato del materiale consegnato
+
+- Snapshot 23 dicembre 2026.
+- Website APIC: https://apic-pontino-italia-cina.brainyshark8192.chatgpt.site/
+- Ultima versione site verificata: 7; commit d10f41deeb79beb61aac011444195749793d0d25. La cartella site è estratta direttamente dall'albero Git di quel commit. Sono esclusi la cartella .git e le credenziali. Il manifest di hosting è parte dei sorgenti, non è un segreto.
+- Tutti i documenti DOCX provengono dalla revisione corrente verificata della Library (versione 1, modifica 22 dicembre 2026) e sono stati confrontati byte per byte con le copie locali usate per i PDF. I Markdown sono trascrizioni strutturate, non sostituiscono il DOCX giuridicamente adottato (lo statuto è ancora una bozza).
+- Presentazione: contenuto corrente ispezionato nel deck ChatGPT (15 slide, sequenza di salvataggio 5); render originali per le slide non cambiate e render aggiornati per quelle modificate. I testi di ogni slide nei layout di render sono stati confrontati con quelli del deck corrente; la CTA finale è ora slide 15. Il PDF è una copia visiva raster delle slide correnti; MD e JSON conservano testo e geometrie. Non è un'esportazione PPTX nativa. L'originale: https://chatgpt.com/space/page_6f971a01a8f48191980c304641a7666b.
+- I CSV sono estrazioni dai materiali prodotti; includono dati pubblici aggregati, scenari di crescita, schede e fonti. I link non sono stati rivalidati in tempo reale durante la migrazione.
+- Il manuale Claude, i registri, i file Nginx/Docker, gli strumenti di QA e il backlog sono aggiunte di handover per favorire l'autonomia futura. Non sono stati pubblicati sul sito esistente e nessun job è stato attivato. Gli script locali di build/validazione/smoke sono testati; le configurazioni Docker/Nginx sono esempi da testare sull'ambiente destinatario. Non viene promesso accesso a servizi ChatGPT da un altro agente.

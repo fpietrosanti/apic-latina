@@ -1,0 +1,305 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/idpdpj",
+    "index": 8,
+    "layout": {
+      "id": "ly/j6ps7m5k",
+      "name": "Blank"
+    },
+    "backgroundColor": "rgba(251,249,244,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "elements": [
+    {
+      "id": "sh/7e1c3ut0",
+      "kind": "shape",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "width": 1280,
+        "height": 12
+      },
+      "geometry": "rect",
+      "fillColor": "#204D40",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/svud8jap",
+      "kind": "textbox",
+      "name": "Title",
+      "position": {
+        "left": 55,
+        "top": 47,
+        "width": 1170,
+        "height": 70
+      },
+      "text": "Latina–China Business Forum",
+      "style": {
+        "fontSize": 42.67,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/dw3uhora",
+      "kind": "textbox",
+      "name": "Subtitle",
+      "position": {
+        "left": 58,
+        "top": 125,
+        "width": 1150,
+        "height": 60
+      },
+      "text": "Convegno istituzionale + matching B2B prequalificato, in presenza e da remoto",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/nqpw7idc",
+      "kind": "shape",
+      "position": {
+        "left": 55,
+        "top": 663,
+        "width": 1170,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#D6D4CA",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/2pgfydcr",
+      "kind": "textbox",
+      "name": "Footer",
+      "position": {
+        "left": 55,
+        "top": 675,
+        "width": 1120,
+        "height": 25
+      },
+      "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione",
+      "style": {
+        "fontSize": 14.67,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/ps7e9sbi",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 218,
+        "width": 535,
+        "height": 45
+      },
+      "text": "Mattina",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/oryx0nux",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 261,
+        "width": 535,
+        "height": 90
+      },
+      "text": "Mercato cinese, strumenti export, due filiere selezionate e pitch aziendali.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/bupwb2t8",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 363,
+        "width": 535,
+        "height": 45
+      },
+      "text": "Pomeriggio",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/atgf2xcn",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 406,
+        "width": 535,
+        "height": 90
+      },
+      "text": "Incontri di 20 minuti concordati fra aziende; mentoring per aspiranti imprenditori.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/xwredsbe",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 508,
+        "width": 535,
+        "height": 45
+      },
+      "text": "Dopo l’evento",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/cvyx4nut",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 551,
+        "width": 535,
+        "height": 90
+      },
+      "text": "Follow-up a 7, 30 e 90 giorni; rapporto aggregato sulle azioni successive.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/ry5wzyd4",
+      "kind": "shape",
+      "position": {
+        "left": 670,
+        "top": 218,
+        "width": 550,
+        "height": 374
+      },
+      "geometry": "rect",
+      "fillColor": "#EFECE4",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/qxwvqtcj",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 690,
+        "top": 238,
+        "width": 505,
+        "height": 49
+      },
+      "text": "Obiettivi pilota",
+      "style": {
+        "fontSize": 29.33,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/up4ru50j",
+      "kind": "textbox",
+      "name": "Metric",
+      "position": {
+        "left": 690,
+        "top": 303,
+        "width": 505,
+        "height": 230
+      },
+      "text": "20–30 operatori\n20–30 matching concordati\n8 azioni di approfondimento\n3 seguiti documentati a 90 giorni",
+      "style": {
+        "fontSize": 30.67,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/vqd8nah4",
+      "kind": "textbox",
+      "name": "Caption",
+      "position": {
+        "left": 690,
+        "top": 543,
+        "width": 510,
+        "height": 45
+      },
+      "text": "Almeno 12 incontri accettati prima di confermare l’evento autonomo.",
+      "style": {
+        "fontSize": 18.67,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    }
+  ]
+}

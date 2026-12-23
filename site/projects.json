@@ -1,0 +1,734 @@
+[
+  {
+    "id": "capodanno",
+    "area": "culture",
+    "it": {
+      "title": "Capodanno cinese a Latina",
+      "goal": "Una festa annuale della comunità pontina, aperta alla cittadinanza, in Piazza del Popolo.",
+      "lead": "Coordinatore della manifestazione",
+      "team": [
+        "Relazioni istituzionali e permessi",
+        "Programma culturale e artisti",
+        "Logistica, sicurezza e volontari",
+        "Comunicazione bilingue"
+      ],
+      "start": [
+        "Costituire il gruppo operativo e definire una proposta sostenibile.",
+        "Confrontarsi con Comune, associazioni romane e realtà culturali; verificare data, spazio, autorizzazioni e preventivi.",
+        "Preparare programma, budget e piano dei volontari; decidere se realizzare un formato ridotto."
+      ],
+      "run": [
+        "Coordinare fornitori e partner autorizzati, turni dei volontari e comunicazione.",
+        "Gestire l'evento secondo gli accordi e raccogliere un bilancio partecipativo."
+      ],
+      "output": "Proposta al Comune, programma, checklist organizzativa e resoconto annuale riutilizzabile.",
+      "time": "A progetto; più intenso prima della festa",
+      "partners": "Comune di Latina, scuole, associazioni romane, operatori culturali e gastronomici."
+    },
+    "zh": {
+      "title": "拉蒂纳春节文化节",
+      "goal": "在拉蒂纳人民广场举办面向全体市民的年度华人社区庆祝活动。",
+      "lead": "活动总协调人",
+      "team": [
+        "机构联络与许可",
+        "文化节目与表演者联络",
+        "后勤、安全和志愿者",
+        "双语宣传"
+      ],
+      "start": [
+        "组建执行团队，确定可持续的活动方案。",
+        "与市政府、罗马协会和文化团体沟通，核实日期、场地、许可及预算。",
+        "制定节目、预算和志愿者计划；决定是否采用小型方案。"
+      ],
+      "run": [
+        "协调获授权的供应商和合作伙伴、志愿者排班及宣传。",
+        "按约定执行活动，并收集参与反馈。"
+      ],
+      "output": "市政府提案、活动方案、筹备清单及可复用的年度总结。",
+      "time": "项目制；活动前较集中",
+      "partners": "拉蒂纳市政府、学校、罗马协会、文化和餐饮机构。"
+    }
+  },
+  {
+    "id": "cinese",
+    "area": "culture",
+    "it": {
+      "title": "Cinese per italiani",
+      "goal": "Avvicinare adulti e ragazzi al mandarino con percorsi pratici e accessibili.",
+      "lead": "Referente didattico",
+      "team": [
+        "Docenti e madrelingua",
+        "Organizzazione gruppi e spazi",
+        "Revisione materiali"
+      ],
+      "start": [
+        "Rilevare livelli, numero di interessati e disponibilità orarie.",
+        "Concordare insegnanti, spazi e condizioni; partire con un incontro introduttivo.",
+        "Preparare un modulo pilota con obiettivi e materiali riutilizzabili."
+      ],
+      "run": [
+        "Gestire appuntamenti e presenze, raccogliere feedback e proporre moduli successivi.",
+        "Concordare eventuali costi e indirizzare ai corsi specialistici esistenti."
+      ],
+      "output": "Sillabo introduttivo, materiali condivisibili e valutazione del modulo.",
+      "time": "1–2 ore/settimana di coordinamento, oltre alle lezioni",
+      "partners": "Docenti locali, Istituto Confucio e associazioni culturali romane."
+    },
+    "zh": {
+      "title": "面向意大利人的中文课程",
+      "goal": "为成人和青少年提供实用、易于参与的普通话学习机会。",
+      "lead": "教学负责人",
+      "team": [
+        "教师与中文母语者",
+        "分组及场地组织",
+        "教材审核"
+      ],
+      "start": [
+        "调查水平、报名意向和可参加时间。",
+        "协调教师、场地及条件，先开展一次入门体验。",
+        "设计有明确目标和可复用资料的试点课程。"
+      ],
+      "run": [
+        "安排课程与出勤、收集反馈并提出后续模块。",
+        "明确可能产生的费用，并介绍现有专业课程。"
+      ],
+      "output": "入门教学大纲、可共享资料及课程评估。",
+      "time": "协调每周约1–2小时，授课另计",
+      "partners": "当地教师、孔子学院及罗马文化协会。"
+    }
+  },
+  {
+    "id": "italiano",
+    "area": "culture",
+    "it": {
+      "title": "Italiano, storia ed educazione civica",
+      "goal": "Aiutare i residenti di lingua cinese a conoscere lingua, storia italiana e vita civica.",
+      "lead": "Referente formazione e integrazione",
+      "team": [
+        "Docenti di italiano L2",
+        "Mediatori bilingui",
+        "Esperti di storia e cittadinanza"
+      ],
+      "start": [
+        "Ascoltare i bisogni e distinguere livelli linguistici e argomenti civici.",
+        "Confrontarsi con CPIA e docenti; predisporre un primo laboratorio.",
+        "Selezionare fonti ufficiali e materiali accessibili in entrambe le lingue."
+      ],
+      "run": [
+        "Organizzare incontri regolari su lingua, istituzioni e storia; indirizzare ai servizi competenti.",
+        "Verificare comprensione e utilità senza promettere certificazioni."
+      ],
+      "output": "Percorso pilota, glossario bilingue civico e risorse pubbliche annotate.",
+      "time": "1–2 ore/settimana di coordinamento",
+      "partners": "CPIA, docenti, biblioteche e Il Mandarino."
+    },
+    "zh": {
+      "title": "意大利语、意大利历史与公民教育",
+      "goal": "帮助中文居民了解意大利语、意大利历史和当地公民生活。",
+      "lead": "语言教育与融入负责人",
+      "team": [
+        "意大利语二语教师",
+        "双语协助人员",
+        "历史及公民教育专家"
+      ],
+      "start": [
+        "了解实际需求，区分语言水平和公民教育主题。",
+        "与成人教育中心CPIA及教师沟通，安排首次工作坊。",
+        "选择官方来源及双语易读资料。"
+      ],
+      "run": [
+        "定期组织语言、制度及历史交流，必要时引导至专业服务机构。",
+        "评估理解和实用性，不承诺提供官方证书。"
+      ],
+      "output": "试点课程、双语公民词汇表及带注释的公共资料。",
+      "time": "协调每周约1–2小时",
+      "partners": "成人教育中心、教师、图书馆及Il Mandarino。"
+    }
+  },
+  {
+    "id": "storia-cina",
+    "area": "culture",
+    "it": {
+      "title": "Storia e cultura della Cina",
+      "goal": "Far conoscere la Cina attraverso storia, società, letteratura e tradizioni, senza stereotipi.",
+      "lead": "Curatore del ciclo culturale",
+      "team": [
+        "Relatori e sinologi",
+        "Ricerca e raccolta fonti",
+        "Moderazione e traduzione"
+      ],
+      "start": [
+        "Scegliere 3 temi e individuare relatori qualificati.",
+        "Associare a ogni sessione fonti, letture e contesto.",
+        "Programmare un incontro pilota con un partner culturale."
+      ],
+      "run": [
+        "Curare un ciclo mensile o bimestrale, agevolare domande e dialogo.",
+        "Pubblicare materiali autorizzati e bibliografie verificabili."
+      ],
+      "output": "Calendario di seminari, schede di lettura e bibliografia bilingue.",
+      "time": "2–4 ore/mese",
+      "partners": "Sapienza, Sinaforum, Istituto Confucio, biblioteche."
+    },
+    "zh": {
+      "title": "中国历史与文化",
+      "goal": "通过历史、社会、文学与传统认识真实多元的中国，避免刻板印象。",
+      "lead": "文化讲座策划人",
+      "team": [
+        "讲者与汉学研究人员",
+        "资料与来源整理",
+        "主持及翻译"
+      ],
+      "start": [
+        "选定三个主题并寻找合适的讲者。",
+        "为每场活动准备来源、阅读材料和背景。",
+        "与文化合作方安排首场试点。"
+      ],
+      "run": [
+        "每月或每两月举办交流，鼓励提问与讨论。",
+        "发布获得授权的资料和可核查书目。"
+      ],
+      "output": "讲座日历、阅读资料和双语参考书目。",
+      "time": "每月约2–4小时",
+      "partners": "罗马大学、Sinaforum、孔子学院及图书馆。"
+    }
+  },
+  {
+    "id": "cucina",
+    "area": "culture",
+    "it": {
+      "title": "Cucina e tradizioni gastronomiche",
+      "goal": "Laboratori pratici di cucina cinese regionale e scambi con le tradizioni pontine.",
+      "lead": "Coordinatore dei laboratori gastronomici",
+      "team": [
+        "Cuochi e appassionati",
+        "Gestione ingredienti e spazi",
+        "Accoglienza e ricette bilingui"
+      ],
+      "start": [
+        "Sondare ricette, partecipanti e disponibilità di una cucina idonea.",
+        "Definire format, ingredienti, allergeni, costi e requisiti di sicurezza.",
+        "Avviare una prima lezione pratica con un operatore idoneo."
+      ],
+      "run": [
+        "Organizzare singoli laboratori e assaggi in condizioni appropriate.",
+        "Raccogliere ricette con autorizzazione e feedback dei partecipanti."
+      ],
+      "output": "Ricettario bilingue, schede degli ingredienti e format ripetibile.",
+      "time": "2–4 ore per laboratorio, preparazione a parte",
+      "partners": "Cuochi, ristoratori, spazi attrezzati e associazioni gastronomiche."
+    },
+    "zh": {
+      "title": "中国美食与饮食传统",
+      "goal": "以中国地方美食实操课促进与拉蒂纳当地饮食文化的交流。",
+      "lead": "美食工作坊协调人",
+      "team": [
+        "厨师及烹饪爱好者",
+        "食材与场地管理",
+        "接待及双语食谱"
+      ],
+      "start": [
+        "调查希望学习的菜式、人数与合适厨房。",
+        "确定形式、食材、过敏原、费用与安全要求。",
+        "与符合要求的合作方开展首场体验课。"
+      ],
+      "run": [
+        "在适当条件下组织单次工作坊和品尝活动。",
+        "经授权整理食谱并收集参与者反馈。"
+      ],
+      "output": "双语食谱、食材说明及可复用活动模式。",
+      "time": "每次约2–4小时，筹备另计",
+      "partners": "厨师、餐饮业者、合适厨房及美食协会。"
+    }
+  },
+  {
+    "id": "badminton",
+    "area": "sport",
+    "it": {
+      "title": "Badminton Club",
+      "goal": "Partire dalla comunità cinese e aprire il badminton a tutta la cittadinanza, anche all'aperto.",
+      "lead": "Responsabile del gruppo badminton",
+      "team": [
+        "Giocatori esperti o istruttori",
+        "Contatti con palestre e Comune",
+        "Materiale, prenotazioni e accoglienza"
+      ],
+      "start": [
+        "Raccogliere almeno un nucleo di interessati e individuare una palestra.",
+        "Verificare attrezzature, copertura e condizioni del partner sportivo.",
+        "Proporre 4 sessioni pilota; valutare dimostrazioni autorizzate al mercato del martedì."
+      ],
+      "run": [
+        "Gestire prenotazioni e incontri secondo disponibilità; agevolare principianti.",
+        "Proporre tornei misti e giornate pubbliche con partner qualificati."
+      ],
+      "output": "Calendario, lista attrezzature, regole di partecipazione e format del torneo.",
+      "time": "2 ore/settimana circa",
+      "partners": "Centri sportivi, FIBa e soggetti locali qualificati, Comune."
+    },
+    "zh": {
+      "title": "羽毛球俱乐部",
+      "goal": "从华人爱好者群体出发，逐步向所有市民开放，包括户外体验。",
+      "lead": "羽毛球小组负责人",
+      "team": [
+        "有经验的球员或教练",
+        "体育场馆与市政府联络",
+        "用品、预约及接待"
+      ],
+      "start": [
+        "了解核心参与人数并寻找体育场馆。",
+        "核实装备、保险及体育合作方条件。",
+        "安排四次试点；评估周二集市经许可开展体验活动的可能性。"
+      ],
+      "run": [
+        "按资源安排预约与活动，帮助新手加入。",
+        "与合格合作方组织中意混合友谊赛和开放日。"
+      ],
+      "output": "活动日历、装备清单、参与规则及友谊赛方案。",
+      "time": "每周约2小时",
+      "partners": "体育中心、羽毛球协会及当地专业体育机构、市政府。"
+    }
+  },
+  {
+    "id": "mahjong",
+    "area": "sport",
+    "it": {
+      "title": "Mahjong Club – 麻将",
+      "goal": "Creare un punto di incontro ricreativo e intergenerazionale, senza puntate né scommesse.",
+      "lead": "Referente del Mahjong",
+      "team": [
+        "Giocatori tutor bilingui",
+        "Organizzazione tavoli e sede",
+        "Accoglienza nuovi giocatori"
+      ],
+      "start": [
+        "Individuare 8 interessati e due set disponibili.",
+        "Concordare una variante e regole condivise; chiedere supporto a gruppi romani o federazione.",
+        "Organizzare una prima serata dimostrativa."
+      ],
+      "run": [
+        "Gestire incontri quindicinali se sostenibili e facilitare i principianti.",
+        "Organizzare un eventuale torneo amichevole senza denaro in gioco."
+      ],
+      "output": "Regole bilingui, calendario, set materiali e schema di torneo.",
+      "time": "2 ore a incontro",
+      "partners": "Federazione Italiana Mah Jong e gruppi romani."
+    },
+    "zh": {
+      "title": "麻将俱乐部",
+      "goal": "建立跨代际的休闲交流空间，不涉及赌注或赌博。",
+      "lead": "麻将活动负责人",
+      "team": [
+        "双语牌友导师",
+        "牌桌及场地组织",
+        "新玩家接待"
+      ],
+      "start": [
+        "寻找八位意向参与者及两套麻将。",
+        "协商统一玩法及规则，向罗马爱好者或麻将协会求助。",
+        "组织首次入门体验。"
+      ],
+      "run": [
+        "条件允许时每两周组织活动，帮助初学者。",
+        "可筹办无金钱投注的友谊赛。"
+      ],
+      "output": "双语规则、活动日历、用品和友谊赛方案。",
+      "time": "每次约2小时",
+      "partners": "意大利麻将协会及罗马爱好者群体。"
+    }
+  },
+  {
+    "id": "xiangqi-weiqi",
+    "area": "sport",
+    "it": {
+      "title": "Xiangqi e Weiqi",
+      "goal": "Diffondere gli scacchi cinesi e, su interesse e disponibilità, il Go come giochi della mente.",
+      "lead": "Referente dei giochi strategici",
+      "team": [
+        "Giocatori e istruttori",
+        "Materiali, scacchiere e regole",
+        "Contatti con scuole e circoli"
+      ],
+      "start": [
+        "Trovare volontari esperti e valutare utenti interessati.",
+        "Preparare 3 scacchiere e regole bilingui, chiedere un supporto federale.",
+        "Organizzare una dimostrazione di Xiangqi; aggiungere Weiqi se c'è competenza."
+      ],
+      "run": [
+        "Proporre incontri mensili, mini-tornei e laboratori per ragazzi.",
+        "Condividere progressi e un piccolo manuale introduttivo."
+      ],
+      "output": "Regole tradotte, materiali per l'apprendimento e format di incontri.",
+      "time": "2 ore/mese circa",
+      "partners": "Federazione Italiana Xiangqi, circoli di scacchi e Go."
+    },
+    "zh": {
+      "title": "中国象棋与围棋",
+      "goal": "推广中国象棋，并在有需求和资源时开展围棋智力游戏活动。",
+      "lead": "棋类活动负责人",
+      "team": [
+        "棋手与导师",
+        "棋盘、材料及规则",
+        "学校与棋类俱乐部联系"
+      ],
+      "start": [
+        "寻找有经验的志愿者并了解参与意向。",
+        "准备三套棋具和双语规则，联系相关协会。",
+        "安排象棋示范活动；有专业人员时加入围棋。"
+      ],
+      "run": [
+        "举办每月交流、友谊赛和青少年工作坊。",
+        "分享学习进展及简明入门手册。"
+      ],
+      "output": "双语规则、学习资料和活动方案。",
+      "time": "每月约2小时",
+      "partners": "意大利中国象棋协会、国际象棋及围棋团体。"
+    }
+  },
+  {
+    "id": "famiglie-scuole",
+    "area": "family",
+    "it": {
+      "title": "La Cina entra a scuola – famiglie e bambini",
+      "goal": "Favorire la conoscenza reciproca fra bambini italiani, cinesi e famiglie miste, con esperienze condivise.",
+      "lead": "Referente famiglie e scuola",
+      "team": [
+        "Genitori e mediatori bilingui",
+        "Educatori e docenti",
+        "Laboratori creativi e giochi",
+        "Tutela dei minori"
+      ],
+      "start": [
+        "Ascoltare famiglie e dirigenti scolastici, definire fascia d'età e bisogno.",
+        "Proporre un laboratorio di racconti, calligrafia, giochi o festività.",
+        "Concordare attività, supervisione, autorizzazioni e uso di immagini."
+      ],
+      "run": [
+        "Organizzare occasioni per famiglie e laboratori co-progettati con le scuole.",
+        "Raccogliere feedback anonimo e condividere materiali autorizzati."
+      ],
+      "output": "Kit didattico adattabile, calendario e schede per genitori e insegnanti.",
+      "time": "2–4 ore/mese per coordinamento",
+      "partners": "Scuole di Latina, genitori, Associna e associazioni educative romane."
+    },
+    "zh": {
+      "title": "中国文化进校园——家庭与儿童",
+      "goal": "通过共同体验，让意大利儿童、华裔儿童及中意家庭相互了解。",
+      "lead": "家庭与学校项目负责人",
+      "team": [
+        "家长与双语协助人员",
+        "教育工作者与教师",
+        "创意工作坊和游戏",
+        "未成年人保护"
+      ],
+      "start": [
+        "倾听家庭和学校负责人，明确年龄及需求。",
+        "提出故事、书法、游戏或传统节日工作坊。",
+        "商定活动、成人监督、相关许可及影像使用。"
+      ],
+      "run": [
+        "与学校共同设计活动，并组织家庭交流。",
+        "收集匿名反馈并分享获得授权的教学资料。"
+      ],
+      "output": "可调整的教学工具包、日历和家长教师资料。",
+      "time": "协调每月约2–4小时",
+      "partners": "拉蒂纳学校、家长、Associna及罗马教育协会。"
+    }
+  },
+  {
+    "id": "business-club",
+    "area": "business",
+    "it": {
+      "title": "Business Club Italia–Cina",
+      "goal": "Connettere aziende, professionisti e aspiranti imprenditori, valorizzando le competenze sino-italiane.",
+      "lead": "Coordinatore del Business Club",
+      "team": [
+        "Relazioni con aziende italiane e cinesi",
+        "Facilitatori di networking bilingui",
+        "Mentor e analisi delle filiere"
+      ],
+      "start": [
+        "Raccogliere bisogni e disponibilità di almeno 6 operatori.",
+        "Identificare 2 filiere pontine e un primo incontro di 90 minuti.",
+        "Confrontarsi con INFORMARE e le reti imprenditoriali esistenti."
+      ],
+      "run": [
+        "Gestire piccoli incontri, mentoring e visite aziendali con partner.",
+        "Facilitare contatti consensuali e seguire gli approfondimenti, senza promettere affari."
+      ],
+      "output": "Mappa aggregata di competenze, schede progetto, calendario e resoconti.",
+      "time": "1–2 ore/settimana",
+      "partners": "INFORMARE, Camera di Commercio, UNIIC, reti imprenditoriali romane."
+    },
+    "zh": {
+      "title": "中意商务交流俱乐部",
+      "goal": "连接企业、专业人士与创业者，发挥中意双文化人才的优势。",
+      "lead": "商务俱乐部协调人",
+      "team": [
+        "中意企业联络",
+        "双语交流促进者",
+        "创业导师与产业分析"
+      ],
+      "start": [
+        "收集至少六位经营者的需求和参与意向。",
+        "确定两个当地产业方向及首次90分钟交流会。",
+        "与INFORMARE及现有企业网络沟通。"
+      ],
+      "run": [
+        "与合作方开展小型交流、创业辅导和企业参访。",
+        "在双方同意下促成联系，跟进需求，不承诺商业成果。"
+      ],
+      "output": "汇总能力地图、项目简介、日历和活动总结。",
+      "time": "每周约1–2小时",
+      "partners": "INFORMARE、商会、UNIIC及罗马创业网络。"
+    }
+  },
+  {
+    "id": "business-forum",
+    "area": "business",
+    "it": {
+      "title": "Latina–China Business Forum",
+      "goal": "Convegno istituzionale e matching B2B per favorire l'export pontino e lo scambio imprenditoriale.",
+      "lead": "Responsabile del forum e matching",
+      "team": [
+        "Relazioni istituzionali e patrocinio",
+        "Selezione aziende e controparti",
+        "Agenda B2B e interpreti",
+        "Logistica e comunicazione"
+      ],
+      "start": [
+        "Condividere una concept note con Comune e INFORMARE.",
+        "Valutare il patrocinio e il contributo di ICE, Ambasciata cinese, CCPIT e camere di commercio.",
+        "Selezionare filiere, raccogliere profili aziendali e verificare incontri reciprocamente accettati."
+      ],
+      "run": [
+        "Organizzare plenaria, incontri B2B e mentoring; garantire interpreti e agenda.",
+        "Seguire le azioni concordate a 30 e 90 giorni; pubblicare risultati aggregati."
+      ],
+      "output": "Concept note, agenda, schede matching e report; nessun patrocinio o accordo è già acquisito.",
+      "time": "A progetto, con maggiore impegno prima del forum",
+      "partners": "Camera di Commercio, INFORMARE, ICE, CCPIT, Ambasciata RPC, camere Italia-Cina, Lazio Innova."
+    },
+    "zh": {
+      "title": "拉蒂纳中意经贸合作论坛",
+      "goal": "举办机构研讨会与B2B商务对接，促进当地产品出口及企业家交流。",
+      "lead": "论坛与商务对接负责人",
+      "team": [
+        "机构联络与支持申请",
+        "企业与合作方筛选",
+        "商务预约与口译",
+        "后勤与宣传"
+      ],
+      "start": [
+        "与市政府及INFORMARE分享简要方案。",
+        "评估向ICE、中国使馆、贸促会及商会申请合作和支持。",
+        "筛选产业、收集企业资料，核实双方确认的预约会谈。"
+      ],
+      "run": [
+        "组织全体会议、预约式B2B及创业辅导，安排口译与日程。",
+        "在30及90天跟进约定行动，发布汇总结果。"
+      ],
+      "output": "项目简案、日程、对接表及总结；任何机构支持或协议均尚未确认。",
+      "time": "项目制；论坛筹备期较集中",
+      "partners": "商会、INFORMARE、ICE、中国贸促会、中国使馆、中意商会及Lazio Innova。"
+    }
+  },
+  {
+    "id": "ai-commons",
+    "area": "innovation",
+    "it": {
+      "title": "AI Beyond Borders – EU-China Commons",
+      "goal": "Giornata sulle IA europee e cinesi: divulgazione, confronto tecnico e digital commons.",
+      "lead": "Coordinatore tecnico e scientifico",
+      "team": [
+        "Relatori e divulgatori",
+        "Sviluppatori, demo e benchmark",
+        "Ricerca open source e digital commons",
+        "Rapporti con università e comunità tecniche"
+      ],
+      "start": [
+        "Individuare un partner tecnico/accademico, relatori e sede.",
+        "Preparare due sessioni, pubblica e specialistica, e una presentazione del progetto EU-China Commons.",
+        "Definire modelli, prove riproducibili, dataset pubblici o sintetici, licenze e risorse necessarie."
+      ],
+      "run": [
+        "Curare sessioni e workshop, condividere materiali e risultati autorizzati.",
+        "Sviluppare eventuali progetti pilota su interoperabilità, strumenti bilingui e commons; distinguere proposte e accordi reali."
+      ],
+      "output": "Programma bilingue, materiali delle demo, protocollo di confronto e possibili progetti aperti.",
+      "time": "Gruppo a progetto; 1–2 ore/settimana durante preparazione",
+      "partners": "Sapienza Polo Pontino e DIAG, CNR ISTC, comunità open source e altri soggetti da invitare."
+    },
+    "zh": {
+      "title": "AI Beyond Borders——中欧人工智能与数字公共资源",
+      "goal": "围绕欧洲与中国AI举办科普、技术交流和数字公共资源活动。",
+      "lead": "技术与科研协调人",
+      "team": [
+        "讲者与科普志愿者",
+        "开发者、演示与评测",
+        "开源及数字公共资源研究",
+        "大学与技术社区联络"
+      ],
+      "start": [
+        "寻找技术或学术伙伴、讲者及场地。",
+        "准备公众科普和专业技术两场活动，以及EU-China Commons项目介绍。",
+        "明确模型、可复现测试、公开或合成数据、许可及资源。"
+      ],
+      "run": [
+        "组织讲座和工作坊，分享获授权的材料和结果。",
+        "探索互操作、双语工具及公共资源试点，区分倡议和已达成协议。"
+      ],
+      "output": "双语日程、演示资料、比较测试方法与潜在开放项目。",
+      "time": "项目制；筹备期每周约1–2小时",
+      "partners": "罗马大学拉蒂纳校区及DIAG、CNR ISTC、开源社区与其他待邀请机构。"
+    }
+  },
+  {
+    "id": "rete-roma",
+    "area": "network",
+    "it": {
+      "title": "Rete associativa Roma–Latina",
+      "goal": "Valorizzare l'associativismo già esistente, condividere iniziative e costruire collaborazioni reciproche.",
+      "lead": "Referente partenariati e rete",
+      "team": [
+        "Contatti con associazioni romane",
+        "Coordinamento eventi e delegazioni",
+        "Scambio materiali e competenze"
+      ],
+      "start": [
+        "Mappare realtà culturali, sportive e imprenditoriali già operative e selezionare pochi contatti prioritari.",
+        "Chiedere incontri conoscitivi e verificare calendario esistente.",
+        "Proporre una prima partecipazione a Roma e una collaborazione da ospitare a Latina."
+      ],
+      "run": [
+        "Tenere il calendario condiviso aggiornato e definire ruoli per ogni iniziativa.",
+        "Organizzare scambi, evitare sovrapposizioni e verificare valore reciproco."
+      ],
+      "output": "Mappa pubblicabile dei partner, calendario e accordi di collaborazione autorizzati.",
+      "time": "2–4 ore/mese",
+      "partners": "Federazione romana, Associna, ASIC, gruppi sportivi e culturali."
+    },
+    "zh": {
+      "title": "罗马—拉蒂纳协会协作网络",
+      "goal": "发挥现有协会的优势，共享活动并构建互惠合作。",
+      "lead": "合作伙伴与网络负责人",
+      "team": [
+        "罗马协会联络",
+        "活动及代表团协调",
+        "资料和专业知识交流"
+      ],
+      "start": [
+        "梳理现有文化、体育及企业协会，优先联系少数合适伙伴。",
+        "申请交流会面并了解现有活动日历。",
+        "提出参与罗马现有活动及在拉蒂纳共同举办一次活动。"
+      ],
+      "run": [
+        "更新共享日历，明确各次活动的合作角色。",
+        "组织交流，避免重复，并评估双方受益情况。"
+      ],
+      "output": "可公开的合作网络图、日历、经授权的合作协议。",
+      "time": "每月约2–4小时",
+      "partners": "罗马华人协会联合组织、Associna、ASIC及体育文化团体。"
+    }
+  },
+  {
+    "id": "comunicazione",
+    "area": "network",
+    "it": {
+      "title": "Comunicazione bilingue e portale aperto",
+      "goal": "Tenere il progetto accessibile e aggiornato in italiano e cinese, usando canali occidentali e cinesi.",
+      "lead": "Responsabile comunicazione e contenuti digitali",
+      "team": [
+        "Redazione e traduzioni IT/ZH",
+        "Web e gestione documentazione",
+        "Facebook, Instagram, WeChat, Xiaohongshu",
+        "Foto e grafica autorizzate"
+      ],
+      "start": [
+        "Concordare linee editoriali, accessi, privacy e modalità di revisione.",
+        "Individuare referenti bilingui e creare gli account ufficiali quando autorizzati.",
+        "Definire schede dei progetti, calendario, contatti e raccolta di candidature."
+      ],
+      "run": [
+        "Aggiornare le informazioni, mantenere canali e QR code verificati, pubblicare avanzamenti.",
+        "Moderare i canali e condividere materiali utili nel rispetto di diritti e consensi."
+      ],
+      "output": "Sito bilingue, calendario editoriale, linee guida e archivio di contenuti autorizzati.",
+      "time": "1–2 ore/settimana",
+      "partners": "Volontari digitali, traduttori e referenti dei progetti."
+    },
+    "zh": {
+      "title": "双语传播与开放网站",
+      "goal": "持续更新中意双语项目内容，使用中国及意大利常用的传播渠道。",
+      "lead": "传播及数字内容负责人",
+      "team": [
+        "中意双语编辑与翻译",
+        "网站和文档维护",
+        "Facebook、Instagram、微信、小红书",
+        "经授权的摄影与设计"
+      ],
+      "start": [
+        "商定编辑规范、账号权限、隐私和审核流程。",
+        "寻找双语负责人，在获授权后开设官方账号。",
+        "确定项目卡片、日历、联系方式和意向参与流程。"
+      ],
+      "run": [
+        "持续更新信息、验证渠道及二维码、发布项目进展。",
+        "管理社区渠道，经授权分享有用资料，尊重权利与同意。"
+      ],
+      "output": "双语网站、编辑日历、内容规范及获授权的材料档案。",
+      "time": "每周约1–2小时",
+      "partners": "数字志愿者、翻译及各项目负责人。"
+    }
+  },
+  {
+    "id": "governance",
+    "area": "network",
+    "it": {
+      "title": "Comitato promotore e governance aperta",
+      "goal": "Costruire l'associazione e garantire un metodo di lavoro trasparente, partecipativo e sostenibile.",
+      "lead": "Coordinatore del comitato promotore",
+      "team": [
+        "Statuto, amministrazione e contabilità",
+        "Accoglienza volontari e adesioni",
+        "Facilitazione delle decisioni",
+        "Documentazione e trasparenza"
+      ],
+      "start": [
+        "Individuare fondatori e verificare statuto, forma giuridica, procedure e obblighi con consulenti.",
+        "Concordare criteri aperti per proporre progetti, assumere responsabilità e partecipare.",
+        "Definire una cadenza minima di confronto, bilancio e gestione dei conflitti."
+      ],
+      "run": [
+        "Curare le decisioni dei competenti organi, verificare risorse e aggiornare lo stato dei progetti.",
+        "Rendere disponibili verbali e materiali pubblicabili, proteggere dati e gestire passaggi di responsabilità."
+      ],
+      "output": "Statuto approvato quando costituita, regole di collaborazione, registro progetti e roadmap condivisa.",
+      "time": "2–3 ore/settimana di coordinamento",
+      "partners": "CSV Lazio, consulenti, volontari fondatori e istituzioni competenti."
+    },
+    "zh": {
+      "title": "筹备委员会与开放治理",
+      "goal": "推动协会成立，建立透明、参与式且可持续的工作方式。",
+      "lead": "筹备委员会协调人",
+      "team": [
+        "章程、行政及财务",
+        "志愿者与会员接待",
+        "协商与决策",
+        "文档与透明度"
+      ],
+      "start": [
+        "寻找发起人，咨询专业人员核实章程、法律形式、流程及义务。",
+        "商定开放的项目提议、责任承担及参与原则。",
+        "确定最低沟通频率、预算及冲突管理机制。"
+      ],
+      "run": [
+        "维护有权决策机构的决定，核实资源并更新项目状态。",
+        "公开可公开的会议记录及资料，保护个人数据并做好责任交接。"
+      ],
+      "output": "成立后获批准的章程、协作规则、项目清单及共享路线图。",
+      "time": "协调每周约2–3小时",
+      "partners": "CSV Lazio、专业顾问、创始志愿者及相关机构。"
+    }
+  }
+]

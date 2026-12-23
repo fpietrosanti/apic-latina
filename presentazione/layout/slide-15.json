@@ -1,0 +1,184 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/s28eat",
+    "index": 14,
+    "layout": {
+      "id": "ly/j6ps7m5k",
+      "name": "Blank"
+    },
+    "backgroundColor": "rgba(32,77,64,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "elements": [
+    {
+      "id": "sh/kfu1on2d",
+      "kind": "shape",
+      "position": {
+        "left": 58,
+        "top": 60,
+        "width": 92,
+        "height": 6
+      },
+      "geometry": "rect",
+      "fillColor": "#D5AB73",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/vql0bilw",
+      "kind": "textbox",
+      "name": "Title",
+      "position": {
+        "left": 58,
+        "top": 110,
+        "width": 1155,
+        "height": 95
+      },
+      "text": "Unisciti alla comunità",
+      "style": {
+        "fontSize": 62.67,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/apsjidkb",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 227,
+        "width": 1135,
+        "height": 107
+      },
+      "text": "Insieme possiamo far crescere i progetti APIC, partecipare alle iniziative o dare un contributo diretto alla loro realizzazione.",
+      "style": {
+        "fontSize": 34.67,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/xs3ids32",
+      "kind": "shape",
+      "position": {
+        "left": 58,
+        "top": 382,
+        "width": 540,
+        "height": 100
+      },
+      "geometry": "rect",
+      "fillColor": "#F3E9D1",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/wru1kn2h",
+      "kind": "shape",
+      "position": {
+        "left": 662,
+        "top": 382,
+        "width": 540,
+        "height": 100
+      },
+      "geometry": "rect",
+      "fillColor": "#F3E9D1",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/nm107ylk",
+      "kind": "textbox",
+      "name": "Channel",
+      "position": {
+        "left": 83,
+        "top": 403,
+        "width": 492,
+        "height": 55
+      },
+      "text": "WhatsApp",
+      "style": {
+        "fontSize": 40,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "center"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/mlszetkf",
+      "kind": "textbox",
+      "name": "Channel",
+      "position": {
+        "left": 687,
+        "top": 403,
+        "width": 492,
+        "height": 55
+      },
+      "text": "WeChat",
+      "style": {
+        "fontSize": 40,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "center"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/2tcni1gz",
+      "kind": "textbox",
+      "name": "Caption",
+      "position": {
+        "left": 58,
+        "top": 505,
+        "width": 1150,
+        "height": 38
+      },
+      "text": "Link di invito ufficiali in preparazione",
+      "style": {
+        "fontSize": 25.33,
+        "typeface": "Arial",
+        "color": "#E1E9E1",
+        "alignment": "center"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/nul4b6hk",
+      "kind": "textbox",
+      "name": "Website",
+      "position": {
+        "left": 58,
+        "top": 590,
+        "width": 1150,
+        "height": 50
+      },
+      "text": "apic-pontino-italia-cina.brainyshark8192.chatgpt.site",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/ryd8yy",
+    "index": 7,
+    "layout": {
+      "id": "ly/j6ps7m5k",
+      "name": "Blank"
+    },
+    "backgroundColor": "rgba(251,249,244,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "elements": [
+    {
+      "id": "sh/3m1gjil4",
+      "kind": "shape",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "width": 1280,
+        "height": 12
+      },
+      "geometry": "rect",
+      "fillColor": "#204D40",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/2lsfad4j",
+      "kind": "textbox",
+      "name": "Title",
+      "position": {
+        "left": 55,
+        "top": 47,
+        "width": 1170,
+        "height": 70
+      },
+      "text": "Business Club Italia–Cina",
+      "style": {
+        "fontSize": 42.67,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/dc3yps36",
+      "kind": "textbox",
+      "name": "Subtitle",
+      "position": {
+        "left": 58,
+        "top": 125,
+        "width": 1150,
+        "height": 60
+      },
+      "text": "Connettere aziende, aspiranti imprenditori e professionisti del territorio pontino",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/cbuhgn2l",
+      "kind": "shape",
+      "position": {
+        "left": 55,
+        "top": 663,
+        "width": 1170,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#D6D4CA",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/balgn2l0",
+      "kind": "textbox",
+      "name": "Footer",
+      "position": {
+        "left": 55,
+        "top": 675,
+        "width": 1120,
+        "height": 25
+      },
+      "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione",
+      "style": {
+        "fontSize": 14.67,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/q9czexkf",
+      "kind": "shape",
+      "position": {
+        "left": 58,
+        "top": 219,
+        "width": 365,
+        "height": 4
+      },
+      "geometry": "rect",
+      "fillColor": "#AD4133",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/lgnytc32",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 236,
+        "width": 365,
+        "height": 50
+      },
+      "text": "Conoscersi",
+      "style": {
+        "fontSize": 32,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/0fehk72x",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 297,
+        "width": 365,
+        "height": 230
+      },
+      "text": "Primo tavolo con almeno 6 operatori, poi appuntamenti trimestrali. Schede bilingui su prodotti, competenze e bisogni.",
+      "style": {
+        "fontSize": 26.67,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/wby1cbm5",
+      "kind": "shape",
+      "position": {
+        "left": 458,
+        "top": 219,
+        "width": 365,
+        "height": 4
+      },
+      "geometry": "rect",
+      "fillColor": "#AD4133",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/hw7ilgna",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 458,
+        "top": 236,
+        "width": 365,
+        "height": 50
+      },
+      "text": "Fare emergere filiere",
+      "style": {
+        "fontSize": 32,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/u9gja14z",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 458,
+        "top": 297,
+        "width": 365,
+        "height": 230
+      },
+      "text": "Agroalimentare, logistica e servizi come prime ipotesi. Verifica delle richieste reali e dei partner pertinenti.",
+      "style": {
+        "fontSize": 26.67,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/vap0j65k",
+      "kind": "shape",
+      "position": {
+        "left": 858,
+        "top": 219,
+        "width": 365,
+        "height": 4
+      },
+      "geometry": "rect",
+      "fillColor": "#AD4133",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/87y18rmt",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 858,
+        "top": 236,
+        "width": 365,
+        "height": 50
+      },
+      "text": "Sviluppare relazioni",
+      "style": {
+        "fontSize": 32,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/987ihwne",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 858,
+        "top": 297,
+        "width": 365,
+        "height": 230
+      },
+      "text": "Mentoring, visite aziendali, contatti e orientamento verso Camera di Commercio e ICE.",
+      "style": {
+        "fontSize": 26.67,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/m5wj614n",
+      "kind": "textbox",
+      "name": "Bottom",
+      "position": {
+        "left": 58,
+        "top": 577,
+        "width": 1160,
+        "height": 48
+      },
+      "text": "APIC facilita il dialogo: non garantisce affari né sostituisce consulenti o intermediari qualificati.",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    }
+  ]
+}

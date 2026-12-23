@@ -1,0 +1,428 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/3qkonu",
+    "index": 11,
+    "layout": {
+      "id": "ly/j6ps7m5k",
+      "name": "Blank"
+    },
+    "backgroundColor": "rgba(251,249,244,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "elements": [
+    {
+      "id": "sh/yd0fq1sz",
+      "kind": "shape",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "width": 1280,
+        "height": 12
+      },
+      "geometry": "rect",
+      "fillColor": "#204D40",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/1k7e9cr6",
+      "kind": "textbox",
+      "name": "Title",
+      "position": {
+        "left": 55,
+        "top": 47,
+        "width": 1170,
+        "height": 70
+      },
+      "text": "Un progetto aperto, da costruire insieme",
+      "style": {
+        "fontSize": 42.67,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/0jexgral",
+      "kind": "textbox",
+      "name": "Subtitle",
+      "position": {
+        "left": 58,
+        "top": 125,
+        "width": 1150,
+        "height": 60
+      },
+      "text": "Metodo ispirato all’open source e ai commons, con responsabilità chiare",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/qpcvqd8j",
+      "kind": "shape",
+      "position": {
+        "left": 55,
+        "top": 663,
+        "width": 1170,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#D6D4CA",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/rqlcjip4",
+      "kind": "textbox",
+      "name": "Footer",
+      "position": {
+        "left": 55,
+        "top": 675,
+        "width": 1120,
+        "height": 25
+      },
+      "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione",
+      "style": {
+        "fontSize": 14.67,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/srudsnqp",
+      "kind": "shape",
+      "position": {
+        "left": 58,
+        "top": 225,
+        "width": 270,
+        "height": 5
+      },
+      "geometry": "rect",
+      "fillColor": "#AD4133",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/dsnuls7a",
+      "kind": "textbox",
+      "name": "Number",
+      "position": {
+        "left": 58,
+        "top": 255,
+        "width": 270,
+        "height": 80
+      },
+      "text": "01",
+      "style": {
+        "fontSize": 53.33,
+        "typeface": "Arial",
+        "color": "#AD4133",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/etwvux8v",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 348,
+        "width": 270,
+        "height": 64
+      },
+      "text": "Idea e piano",
+      "style": {
+        "fontSize": 30.67,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/fu5cn2p0",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 423,
+        "width": 270,
+        "height": 160
+      },
+      "text": "Obiettivi, destinatari, ipotesi e soglia di partenza.",
+      "style": {
+        "fontSize": 26.67,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/0vedw7ql",
+      "kind": "shape",
+      "position": {
+        "left": 358,
+        "top": 225,
+        "width": 270,
+        "height": 5
+      },
+      "geometry": "rect",
+      "fillColor": "#204D40",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/1gnupc76",
+      "kind": "textbox",
+      "name": "Number",
+      "position": {
+        "left": 358,
+        "top": 255,
+        "width": 270,
+        "height": 80
+      },
+      "text": "02",
+      "style": {
+        "fontSize": 53.33,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/uxsbit8b",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 358,
+        "top": 348,
+        "width": 270,
+        "height": 64
+      },
+      "text": "Team",
+      "style": {
+        "fontSize": 30.67,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/vy1cbypw",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 358,
+        "top": 423,
+        "width": 270,
+        "height": 160
+      },
+      "text": "Referente e contributori, competenze e tempo disponibile.",
+      "style": {
+        "fontSize": 26.67,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/j2hsju5o",
+      "kind": "shape",
+      "position": {
+        "left": 658,
+        "top": 225,
+        "width": 270,
+        "height": 5
+      },
+      "geometry": "rect",
+      "fillColor": "#204D40",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/y18rq9o3",
+      "kind": "textbox",
+      "name": "Number",
+      "position": {
+        "left": 658,
+        "top": 255,
+        "width": 270,
+        "height": 80
+      },
+      "text": "03",
+      "style": {
+        "fontSize": 53.33,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/l4zal4nu",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 658,
+        "top": 348,
+        "width": 270,
+        "height": 64
+      },
+      "text": "Realizzazione",
+      "style": {
+        "fontSize": 30.67,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/k3q9sz69",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 658,
+        "top": 423,
+        "width": 270,
+        "height": 160
+      },
+      "text": "Mandato, spazi, risorse, verifiche e prima attività.",
+      "style": {
+        "fontSize": 26.67,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/byx8fu5s",
+      "kind": "shape",
+      "position": {
+        "left": 958,
+        "top": 225,
+        "width": 270,
+        "height": 5
+      },
+      "geometry": "rect",
+      "fillColor": "#204D40",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/axormpo7",
+      "kind": "textbox",
+      "name": "Number",
+      "position": {
+        "left": 958,
+        "top": 255,
+        "width": 270,
+        "height": 80
+      },
+      "text": "04",
+      "style": {
+        "fontSize": 53.33,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/x0fah4ni",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 958,
+        "top": 348,
+        "width": 270,
+        "height": 64
+      },
+      "text": "Risultati aperti",
+      "style": {
+        "fontSize": 30.67,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/wz69oz6d",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 958,
+        "top": 423,
+        "width": 270,
+        "height": 160
+      },
+      "text": "Feedback, resoconto e materiali condivisibili.",
+      "style": {
+        "fontSize": 26.67,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/vu1sre5w",
+      "kind": "textbox",
+      "name": "Caption",
+      "position": {
+        "left": 58,
+        "top": 600,
+        "width": 1160,
+        "height": 36
+      },
+      "text": "Il sito presenta il progetto prima della sezione finale “Contribuisci a realizzare questo progetto”.",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    }
+  ]
+}

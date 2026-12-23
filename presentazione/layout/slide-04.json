@@ -1,0 +1,354 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/9acjid",
+    "index": 3,
+    "layout": {
+      "id": "ly/j6ps7m5k",
+      "name": "Blank"
+    },
+    "backgroundColor": "rgba(251,249,244,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "elements": [
+    {
+      "id": "sh/472tknax",
+      "kind": "shape",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "width": 1280,
+        "height": 12
+      },
+      "geometry": "rect",
+      "fillColor": "#204D40",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/58butsbi",
+      "kind": "textbox",
+      "name": "Title",
+      "position": {
+        "left": 55,
+        "top": 47,
+        "width": 1170,
+        "height": 70
+      },
+      "text": "Le aree di attività",
+      "style": {
+        "fontSize": 42.67,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/i5kbidsr",
+      "kind": "textbox",
+      "name": "Subtitle",
+      "position": {
+        "left": 58,
+        "top": 125,
+        "width": 1150,
+        "height": 60
+      },
+      "text": "Progetti definiti nella loro idea e aperti a persone che vogliono realizzarli.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/j6tcritc",
+      "kind": "shape",
+      "position": {
+        "left": 55,
+        "top": 663,
+        "width": 1170,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#D6D4CA",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/w3itg3a1",
+      "kind": "textbox",
+      "name": "Footer",
+      "position": {
+        "left": 55,
+        "top": 675,
+        "width": 1120,
+        "height": 25
+      },
+      "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione",
+      "style": {
+        "fontSize": 14.67,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/h4rup8b6",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 210,
+        "width": 535,
+        "height": 45
+      },
+      "text": "Cultura e formazione",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/x0jat43a",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 253,
+        "width": 535,
+        "height": 90
+      },
+      "text": "Capodanno, italiano e civica, cinese, storia della Cina e cucina.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/wza9kzmp",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 670,
+        "top": 210,
+        "width": 535,
+        "height": 45
+      },
+      "text": "Sport e giochi della mente",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/by1srul4",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 670,
+        "top": 253,
+        "width": 535,
+        "height": 90
+      },
+      "text": "Badminton, Mahjong ricreativo, Xiangqi e Weiqi.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/axsrip4j",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 347,
+        "width": 535,
+        "height": 45
+      },
+      "text": "Famiglie e bambini",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/9wjapk3y",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 390,
+        "width": 535,
+        "height": 90
+      },
+      "text": "Laboratori bilingui e attività con scuole e genitori.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/ova9gzmd",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 670,
+        "top": 347,
+        "width": 535,
+        "height": 45
+      },
+      "text": "Sviluppo economico",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/nu1snul8",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 670,
+        "top": 390,
+        "width": 535,
+        "height": 90
+      },
+      "text": "Business Club Italia–Cina e Forum con matching B2B.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/m98rep4n",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 484,
+        "width": 535,
+        "height": 45
+      },
+      "text": "Tecnologia e innovazione",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/ts3a1o3i",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 527,
+        "width": 535,
+        "height": 90
+      },
+      "text": "Intelligenza artificiale ed EU-China Commons.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/8rutsj2x",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 670,
+        "top": 484,
+        "width": 535,
+        "height": 45
+      },
+      "text": "Comunità e collaborazione",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/qdo7mlkf",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 670,
+        "top": 527,
+        "width": 535,
+        "height": 90
+      },
+      "text": "Rete Roma–Latina, comunicazione bilingue e governance aperta.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    }
+  ]
+}

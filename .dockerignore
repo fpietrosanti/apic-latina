@@ -1,0 +1,7 @@
+**
+!site/
+!site/dist/
+!site/dist/**
+!operazioni/
+!operazioni/Dockerfile
+!operazioni/nginx.conf

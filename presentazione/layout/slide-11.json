@@ -1,0 +1,285 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/yfl6vd",
+    "index": 10,
+    "layout": {
+      "id": "ly/j6ps7m5k",
+      "name": "Blank"
+    },
+    "backgroundColor": "rgba(251,249,244,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "elements": [
+    {
+      "id": "sh/zi90vix8",
+      "kind": "shape",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "width": 1280,
+        "height": 12
+      },
+      "geometry": "rect",
+      "fillColor": "#204D40",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/87218nyp",
+      "kind": "textbox",
+      "name": "Title",
+      "position": {
+        "left": 55,
+        "top": 47,
+        "width": 1170,
+        "height": 70
+      },
+      "text": "Una rete pontina collegata a Roma",
+      "style": {
+        "fontSize": 42.67,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/98bi1sfa",
+      "kind": "textbox",
+      "name": "Subtitle",
+      "position": {
+        "left": 58,
+        "top": 125,
+        "width": 1150,
+        "height": 60
+      },
+      "text": "Collaborazioni da costruire, senza duplicare le attività delle associazioni esistenti",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/ml0j6dgz",
+      "kind": "shape",
+      "position": {
+        "left": 55,
+        "top": 663,
+        "width": 1170,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#D6D4CA",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/nm90zixk",
+      "kind": "textbox",
+      "name": "Footer",
+      "position": {
+        "left": 55,
+        "top": 675,
+        "width": 1120,
+        "height": 25
+      },
+      "text": "APIC   Associazione Pontina Italo-Cinese   |   Proposta in costituzione",
+      "style": {
+        "fontSize": 14.67,
+        "typeface": "Arial",
+        "color": "#5E6962",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/wb21cny1",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 214,
+        "width": 540,
+        "height": 45
+      },
+      "text": "Roma → Latina",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/hcbi5sfm",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 257,
+        "width": 540,
+        "height": 90
+      },
+      "text": "Invitare docenti, artisti, giocatori e delegazioni, con APIC a curare la comunità locale.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/h8ja5ofa",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 364,
+        "width": 540,
+        "height": 45
+      },
+      "text": "Latina → Roma",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/w7a9wjy5",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 407,
+        "width": 540,
+        "height": 90
+      },
+      "text": "Partecipare a iniziative culturali ed economiche già organizzate, portando famiglie, imprese e competenze pontine.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/v61s3exk",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 58,
+        "top": 514,
+        "width": 540,
+        "height": 45
+      },
+      "text": "Insieme",
+      "style": {
+        "fontSize": 28,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/u5srutgz",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 58,
+        "top": 557,
+        "width": 540,
+        "height": 90
+      },
+      "text": "Concordare poche iniziative reciproche e un calendario condiviso.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/94ja1oze",
+      "kind": "shape",
+      "position": {
+        "left": 650,
+        "top": 210,
+        "width": 570,
+        "height": 410
+      },
+      "geometry": "rect",
+      "fillColor": "#EFECE4",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/83q9sjyt",
+      "kind": "textbox",
+      "name": "Panel heading",
+      "position": {
+        "left": 672,
+        "top": 231,
+        "width": 525,
+        "height": 52
+      },
+      "text": "Interlocutori potenziali",
+      "style": {
+        "fontSize": 29.33,
+        "typeface": "Arial",
+        "color": "#204D40",
+        "bold": true,
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "id": "sh/7ihszeh8",
+      "kind": "textbox",
+      "name": "Body",
+      "position": {
+        "left": 672,
+        "top": 294,
+        "width": 525,
+        "height": 300
+      },
+      "text": "Federazione Internazionale Cinesi di Roma, Associna, ASIC, Sinaforum, Istituto Confucio.\n\nComune, scuole, CPIA, Camera di Commercio e INFORMARE.\n\nICE, Ambasciata RPC, CCPIT/CCOIC, camere e comunità tecnologiche.",
+      "style": {
+        "fontSize": 24,
+        "typeface": "Arial",
+        "color": "#172E29",
+        "alignment": "left"
+      },
+      "geometry": "rect",
+      "lineWidth": 0
+    }
+  ]
+}
