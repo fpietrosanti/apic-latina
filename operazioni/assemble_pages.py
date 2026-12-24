@@ -25,8 +25,7 @@ other = [('Presentazione strategica (15 slide)', 'presentazione/index.html', 'pr
          ('Glossario italiano–cinese', REPO+'operazioni/revisione_zh/GLOSSARIO.md', None),
          ('Brief e decisioni', REPO+'conoscenza/BRIEF_E_DECISIONI.md', None),
          ('Stato e governance', REPO+'conoscenza/STATO_E_GOVERNANCE.md', None),
-         ('Volantino A3 comunità cinese (fronte cinese, retro italiano)', 'documenti/volantini/APIC_Volantino_Comunita_A3.pdf', None),
-         ('Volantino A3 per chi vuole contribuire (italiano)', 'documenti/volantini/APIC_Volantino_Partecipa_A3.pdf', None),
+         ('Volantino A4 fronte cinese / retro italiano', 'documenti/volantini/APIC_Volantino_A4.pdf', None),
          ('Foto profilo per i gruppi WhatsApp e WeChat (PNG)', 'materiali_social/avatar-whatsapp-apic.png', None)]
 rows2 = ''.join(f'<li>{a(h,t)}' + (f' · {a(p,"PDF")}' if p else '') + '</li>' for t, h, p in other)
 dati = ''.join(f'<li>{a("dati/"+f.name, f.name)}</li>' for f in sorted((ROOT/'dati').glob('*.csv')))
