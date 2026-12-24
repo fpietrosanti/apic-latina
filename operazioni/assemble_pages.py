@@ -10,6 +10,7 @@ M = OUT/'materiali'
 shutil.copytree(ROOT/'documenti', M/'documenti')
 shutil.copytree(ROOT/'presentazione', M/'presentazione', ignore=shutil.ignore_patterns('layout'))
 shutil.copytree(ROOT/'dati', M/'dati')
+shutil.copytree(ROOT/'materiali_social', M/'materiali_social')
 for f in ('conoscenza/schede_progetti_bilingui.md', 'conoscenza/BRIEF_E_DECISIONI.md', 'conoscenza/STATO_E_GOVERNANCE.md', 'operazioni/revisione_zh/GLOSSARIO.md'):
     (M/'conoscenza').mkdir(exist_ok=True); shutil.copy(ROOT/f, M/'conoscenza'/Path(f).name)
 (OUT/'.nojekyll').write_text('')
@@ -23,7 +24,10 @@ other = [('Presentazione strategica (15 slide)', 'presentazione/index.html', 'pr
          ('Schede progetti bilingui', REPO+'conoscenza/schede_progetti_bilingui.md', None),
          ('Glossario italiano–cinese', REPO+'operazioni/revisione_zh/GLOSSARIO.md', None),
          ('Brief e decisioni', REPO+'conoscenza/BRIEF_E_DECISIONI.md', None),
-         ('Stato e governance', REPO+'conoscenza/STATO_E_GOVERNANCE.md', None)]
+         ('Stato e governance', REPO+'conoscenza/STATO_E_GOVERNANCE.md', None),
+         ('Volantino A3 comunità cinese (fronte cinese, retro italiano)', 'documenti/volantini/APIC_Volantino_Comunita_A3.pdf', None),
+         ('Volantino A3 per chi vuole contribuire (italiano)', 'documenti/volantini/APIC_Volantino_Partecipa_A3.pdf', None),
+         ('Foto profilo per i gruppi WhatsApp e WeChat (PNG)', 'materiali_social/avatar-whatsapp-apic.png', None)]
 rows2 = ''.join(f'<li>{a(h,t)}' + (f' · {a(p,"PDF")}' if p else '') + '</li>' for t, h, p in other)
 dati = ''.join(f'<li>{a("dati/"+f.name, f.name)}</li>' for f in sorted((ROOT/'dati').glob('*.csv')))
 (M/'index.html').write_text(f'''<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Materiali di lavoro · APIC</title><link rel="stylesheet" href="../editorial.css"></head><body>
